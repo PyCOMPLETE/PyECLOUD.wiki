@@ -8,7 +8,7 @@ To operate it need the following general **tools and libraries**:
  * cython
  * f2py
 
-The procedure for setting up the environment on Ubuntu is described [here](Setup PyECLOUD on Ubuntu).
+The procedure for setting up the environment on Ubuntu is described [here](Setup PyECLOUD on Ubuntu). On SLC 6 we rely on [Anaconda](https://www.continuum.io/downloads). 
 
 PyECLOUD relies on other two CERN developed modules, namely **PyPIC** and **PyKLU** (python wrapper to the KLU solver within [suitesparse](http://faculty.cse.tamu.edu/davis/suitesparse.html) library). The full set of codes can be cloned from git and installed with the following instructions:
 
