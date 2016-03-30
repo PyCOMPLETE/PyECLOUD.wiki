@@ -1,4 +1,4 @@
-PyECLOUD has been tested exclusively on Linux (mainly Ubuntu and SLC distributions). 
+PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
 
 To operate it need the following general tools and libraries:
  * Python 2.7+
@@ -8,4 +8,6 @@ To operate it need the following general tools and libraries:
  * cython
  * f2py
 
-The procedure for setting up the environment on Ubuntu is described [here](Setup PyECLOUD on Ubuntu)
+The procedure for setting up the environment on Ubuntu is described [here](Setup PyECLOUD on Ubuntu).
+
+PyECLOUD relies on other two CERN developed libraries, namely PyPIC and PyKLU.
