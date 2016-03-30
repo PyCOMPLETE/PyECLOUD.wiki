@@ -1,3 +1,3 @@
 Welcome to the PyECLOUD wiki!
 
-[[Documentation]]
+[[Further documentation]]
