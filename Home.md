@@ -1,3 +1,4 @@
 Welcome to the PyECLOUD wiki!
-
-[[Further documentation]]
+These pages contain information on the following topics:
+* [[Installing PyECLOUD]]
+* [[Further documentation]]
