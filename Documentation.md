@@ -4,4 +4,4 @@ Apart from these wiki pages, PyECLOUD includes a series of examples and a [refer
 
 
 
-The reference can be compiled as shown [here](How-to-compile-the-reference).
+Instructions to compile the reference manual can be found [here](How-to-compile-the-reference).
