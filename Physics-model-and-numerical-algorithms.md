@@ -2,5 +2,5 @@ The physical models and numerical algorithms implemented in PyECLOUD are describ
  * [Electron Cloud Studies for CERN Particle Accelerators and Simulation Code Development](http://giadarol.web.cern.ch/giadarol/IadarolaThesis_uploaded_fedoa.pdf) (2014)
 
 The main feature introduced later on are:
- * Boris tracking algorithm for accurate simulations in quadrupole fields (as described [here](https://indico.cern.ch/event/310641/contribution/3/attachments/594402/818138/quad_ecloud_meeting_3.pptx))
- * Shortly-Weller algorithm for accurate field calculation with curved boundaries (as described [here](https://indico.cern.ch/event/320287/contribution/2/attachments/617493/849678/sc_ecloud_meeting_5.pdf))
+ * **Boris tracking algorithm** for accurate simulations in quadrupole fields (as described [here](https://indico.cern.ch/event/310641/contribution/3/attachments/594402/818138/quad_ecloud_meeting_3.pptx))
+ * **Shortly-Weller algorithm** for accurate field calculation with curved boundaries (as described [here](https://indico.cern.ch/event/320287/contribution/2/attachments/617493/849678/sc_ecloud_meeting_5.pdf))
