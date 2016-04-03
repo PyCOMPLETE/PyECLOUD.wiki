@@ -4,5 +4,5 @@ PyECLOUD relies on the [PyPIC](https://github.com/PyCOMPLETE/PyPIC) library (cre
 
 
 These pages contain information on the following topics:
-* [[Installing PyECLOUD]]
+* [[How to install PyECLOUD]]
 * [[Further documentation]]
