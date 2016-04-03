@@ -7,6 +7,7 @@ PyECLOUD relies on the [PyPIC](https://github.com/PyCOMPLETE/PyPIC) library (cre
 To get stated using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
-https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf
+The input and output of the formats is described are described in the:
+* [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf)
 
 * [[Further documentation]]
