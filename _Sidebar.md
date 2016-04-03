@@ -1,3 +1,4 @@
 [[Home]]
    * [[How to install PyECLOUD]]
-    * [[Installing PyECLOUD on Ubuntu]] 
+    * [[Install PyECLOUD on Ubuntu]] 
+   * The PyECLOUD Reference Manual
