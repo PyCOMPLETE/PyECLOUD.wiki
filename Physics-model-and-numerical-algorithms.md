@@ -1,0 +1,2 @@
+The physical models and numerical algorithms implemented in PyECLOUD are described in the document:
+ * [Electron Cloud Studies for CERN Particle Accelerators and Simulation Code Development](http://giadarol.web.cern.ch/giadarol/IadarolaThesis_uploaded_fedoa.pdf)
