@@ -11,4 +11,4 @@ The input and output of the simulation are described are described in the:
 * [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided [here](How to compile the reference)).
 
 Documents describing the physical models and algorithms implemented in PyECLOUD are collected in the page:
- * [[Physics model and numerical algorithms]]
+ * [[Physical models and numerical algorithms]]
