@@ -4,3 +4,4 @@ The physical models and numerical algorithms implemented in PyECLOUD are describ
 The main feature introduced later on are:
  * **Boris tracking algorithm** for accurate simulations in quadrupole fields (as described [here](https://indico.cern.ch/event/310641/contribution/3/attachments/594402/818138/quad_ecloud_meeting_3.pptx))
  * **Shortly-Weller algorithm** for accurate field calculation with curved boundaries (as described [here](https://indico.cern.ch/event/320287/contribution/2/attachments/617493/849678/sc_ecloud_meeting_5.pdf))
+ * **PyEC4PyHT module** to simulate e-cloud effects on beam dynamics combining PyECLOUD with PyHEADTAIL
