@@ -1,4 +1,4 @@
 [[Home]]
    * [[How to install PyECLOUD]]
-    * [[Install PyECLOUD on Ubuntu]] 
-   * [[Reference Manual]]
+    * [[Install on Ubuntu]] 
+   * [[Reference Manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf)]
