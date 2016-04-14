@@ -46,11 +46,13 @@ we get:
 
     I get /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
 
-pip install numpy
-pip install scipy
-pip install cython
-pip install ipython
-pip install matplotlib
+**Step 6**: We use pip to install the python modules that we need
+ 
+     pip install numpy
+     pip install scipy
+     pip install cython
+     pip install ipython
+     pip install matplotlib
 
 i cannot install mpi4py with the compiler that they have
 i try to install it myself...
