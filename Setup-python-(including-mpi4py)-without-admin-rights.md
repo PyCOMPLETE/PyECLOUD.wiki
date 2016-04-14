@@ -55,7 +55,7 @@ we get:
      pip install matplotlib
      pip install h5py
 
-**Step 7 (optional): Installing mpi4pi
+**Step 7 (optional):** Installing mpi4pi
 
 I we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
 
@@ -66,17 +66,26 @@ I we do not have an MPI installation we need to get one (for CERN users: skip th
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
      make all install
 
-I cannot pip install mpi4py with the stuff that hannes has in his .bashrc
-so i login as giadarol on lxplus and I do:
+We set the environment variable for the MPI compiler:
 
-export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpicc
-pip install mpi4py
+    export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpicc
 
-than back to the spacecharge cluster and:
+At this point be careful not to have other MPI paths in your environment (for example set in your .bashrc)
 
-pip install h5py
+pip will use the compiler pointed by your MPICC variable to compile mpi4py:
 
-wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
-sh download_and_install_PyECPyHT.sh
+    pip install mpi4py
 
-https://www.open-mpi.org/faq/?category=building#easy-build
+_Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding to the MPI compiler that has been used. In our case:
+
+   /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpiexec
+
+Of course we can add the folder to our path or create a shortcut.
+
+At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+
+    wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
+    sh download_and_install_PyECPyHT.sh
+
+A couple of references that helped with this task:
+[[https://www.open-mpi.org/faq/?category=building#easy-build]]
