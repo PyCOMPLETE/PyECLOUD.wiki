@@ -36,8 +36,8 @@ The following guide shows how to get a complete python installation without admi
 
 **Step 5:** We activate our brand new virtual environment
 
-   cd py2.7/bin
-   source ./activate
+    cd py2.7/bin
+    source ./activate
 
 If we type:
     
