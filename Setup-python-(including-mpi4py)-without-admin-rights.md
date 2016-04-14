@@ -53,17 +53,18 @@ we get:
      pip install cython
      pip install ipython
      pip install matplotlib
+     pip install h5py
 
-i cannot install mpi4py with the compiler that they have
-i try to install it myself...
-https://www.open-mpi.org/faq/?category=building#easy-build
+**Step 7 (optional): Installing mpi4pi
 
-cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
-wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
-tar jxf openmpi-1.10.2.tar.bz
-cd openmpi-1.10.2
-./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
-make all install
+I we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
+
+     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
+     wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
+     tar jxf openmpi-1.10.2.tar.bz
+     cd openmpi-1.10.2
+    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
+     make all install
 
 I cannot pip install mpi4py with the stuff that hannes has in his .bashrc
 so i login as giadarol on lxplus and I do:
@@ -77,3 +78,5 @@ pip install h5py
 
 wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
 sh download_and_install_PyECPyHT.sh
+
+https://www.open-mpi.org/faq/?category=building#easy-build
