@@ -17,25 +17,34 @@ The following guide shows how to get a complete python installation without admi
     make
     make install
 
-**Step 3:** Install virtualenv
-    cd ..
+**Step 3:** We install virtualenv
+
+     cd ..
      cd python_src
      curl -O https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
      tar -zxvf virtualenv-15.0.0.tar.gz
      cd virtualenv-15.0.0
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python setup.py install
+     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python setup.py install
      cd ..
 
-**Step 4:** Create your virtual environment
+**Step 4:** We create our virtual environment
+
     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
     mkdir virtualenvs
     cd virtualenvs
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/virtualenv py2.7
 
-cd py2.7/bin
-source ./activate
-which python
-#I get /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
+**Step 5:** We activate our brand new virtual environment
+
+   cd py2.7/bin
+   source ./activate
+
+If we type:
+    
+    which python
+we get:
+
+    I get /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
 
 pip install numpy
 pip install scipy
