@@ -88,5 +88,7 @@ At this point we are able to download and install the PyECLOUD-PyHEADTAIL enviro
     sh download_and_install_PyECPyHT.sh
 
 A couple of references that helped with this task:
+
 [1] [[https://www.open-mpi.org/faq/?category=building#easy-build]]
+
 [2] [[http://stackoverflow.com/questions/5506110/is-it-possible-to-install-another-version-of-python-to-virtualenv]]
