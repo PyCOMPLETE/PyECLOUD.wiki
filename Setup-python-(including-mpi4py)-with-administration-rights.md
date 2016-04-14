@@ -1,8 +1,10 @@
 The following guide shows how to get a complete python installation without administrator rights:
 
-We want to get our installation in the folder:
+**Step 1:** We move to the folder where we want to stare our installation:
 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
+
+**Step 2:** We download, compile and install python:
 
      wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz
      mkdir python_src
@@ -12,8 +14,8 @@ We want to get our installation in the folder:
      cd Python-2.7.11
      mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
-make
-make install
+    make
+    make install
 
 cd ..
 cd python_src
