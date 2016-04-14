@@ -1,0 +1,64 @@
+The following guide shows how to get a complete python installation without administrator rights:
+
+We want to get our installation in the folder:
+
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
+
+     wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz
+     mkdir python_src
+     mv Python-2.7.11.tar.xz python_src/
+     cd python_src
+     tar xvfJ Python-2.7.11.tar.xz
+     cd Python-2.7.11
+     mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
+    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
+make
+make install
+
+cd ..
+cd python_src
+curl -O https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
+tar -zxvf virtualenv-15.0.0.tar.gz
+cd virtualenv-15.0.0
+/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python setup.py install
+cd ..
+
+cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
+mkdir virtualenvs
+cd virtualenvs
+/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/virtualenv py2.7
+
+cd py2.7/bin
+source ./activate
+which python
+#I get /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
+
+pip install numpy
+pip install scipy
+pip install cython
+pip install ipython
+pip install matplotlib
+
+i cannot install mpi4py with the compiler that they have
+i try to install it myself...
+https://www.open-mpi.org/faq/?category=building#easy-build
+
+cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
+wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
+tar jxf openmpi-1.10.2.tar.bz
+cd openmpi-1.10.2
+./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
+make all install
+
+I cannot pip install mpi4py with the stuff that hannes has in his .bashrc
+so i login as giadarol on lxplus and I do:
+
+export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpicc
+pip install mpi4py
+
+than back to the spacecharge cluster and:
+
+pip install h5py
+
+wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
+sh download_and_install_PyECPyHT.sh
