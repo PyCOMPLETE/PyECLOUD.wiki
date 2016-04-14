@@ -82,7 +82,7 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 
 Of course we can add the folder to our path or create a shortcut.
 
-At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+**Step 8 (optional):**: At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
 
     wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
     sh download_and_install_PyECPyHT.sh
