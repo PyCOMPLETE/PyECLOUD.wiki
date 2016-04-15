@@ -80,7 +80,7 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpiexec
 
-Of course we can add the folder to our path or create a shortcut.
+Of course we can add the folder to our PATH or create a shortcut.
 
 **Step 8 (optional):**: At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
 
