@@ -32,7 +32,7 @@ The following guide shows how to get a complete python installation without admi
     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
     mkdir virtualenvs
     cd virtualenvs
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/virtualenv/ py2.7
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/virtualenv py2.7 --python=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python
 
 **Step 5:** We activate our brand new virtual environment
 
@@ -44,7 +44,7 @@ If we type:
     which python
 we get:
 
-    I get /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
 
 **Step 6**: We use pip to install the python modules that we need
  
