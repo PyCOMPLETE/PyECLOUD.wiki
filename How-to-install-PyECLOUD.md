@@ -9,7 +9,7 @@ To operate it need the following general **tools and libraries**:
  * f2py
 
 The procedure for setting up the environment on Ubuntu is described in the page
-* [[Install PyECLOUD on Ubuntu]]. 
+* [[Install PyECLOUD on Ubuntu]]
 
 On SLC 6 it is recommended to install [Anaconda](https://www.continuum.io/downloads) and use pip to install the missing modules. Alternative you can compile and install your python following the instruction here (the step concerning mpi4py can be skipped):
 
