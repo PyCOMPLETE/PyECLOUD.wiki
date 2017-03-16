@@ -8,7 +8,7 @@ To get stated using PyECLOUD, you can install the code following the instruction
 * [[How to install PyECLOUD]]
 
 The input and output of the simulation are described in the:
-* [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided [here](How to compile the reference)).
+* [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]].
 
 Documents describing the physical models and algorithms implemented in PyECLOUD are collected in the page:
  * [[Physical models and numerical algorithms]]
