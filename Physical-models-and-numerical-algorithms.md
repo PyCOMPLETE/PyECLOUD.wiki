@@ -9,3 +9,4 @@ Other topics (not described in the document above):
  * **PyEC4PyHT module** to simulate e-cloud effects on beam dynamics combining PyECLOUD with PyHEADTAIL (as described [here](http://indico.cern.ch/event/394530/contribution/3/attachments/789851/1082606/005_pyec4pyht_gi.pptx))
  * **Performance optimization** using cython (as described [here](http://indico.cern.ch/event/394530/contributions/937467/attachments/789851/1082606/005_pyec4pyht_gi.pptx))
  * **Parallelization of the beam dynamics simulations** using the [PyPARIS](https://github.com/PyCOMPLETE/PyPARIS/wiki) tool is described [here](http://indico.cern.ch/event/547910/)
+ * **Implementation of magnetic multipoles** is described [here](https://indico.cern.ch/event/637703/)
