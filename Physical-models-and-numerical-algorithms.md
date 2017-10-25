@@ -10,3 +10,4 @@ Other topics (not described in the document above):
  * **Performance optimization** using cython (as described [here](http://indico.cern.ch/event/394530/contributions/937467/attachments/789851/1082606/005_pyec4pyht_gi.pptx))
  * **Parallelization of the beam dynamics simulations** using the [PyPARIS](https://github.com/PyCOMPLETE/PyPARIS/wiki) tool is described [here](http://indico.cern.ch/event/547910/)
  * **Implementation of magnetic multipoles** is described [here](https://indico.cern.ch/event/637703/)
+ * **Correct implementation of the cosine distribution for the emission angle of the secondary electrons** is described [here](https://indico.cern.ch/event/673160/)
