@@ -8,6 +8,7 @@ On Ubuntu 14.04 the following steps need to be performed to run PyECLOUD:
     sudo apt-get install gfortran
 
 If you need MPI to run simulation in combination with the PyPARIS package:
+
     sudo apt-get install openmpi-bin libopenmpi-dev
     sudo pip install mpi4py
 
