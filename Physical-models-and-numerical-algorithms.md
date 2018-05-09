@@ -1,7 +1,7 @@
 An overview on PyECLOUD's history and main features can be found [here](https://indico.cern.ch/event/580885/).
 
 The physical models and numerical algorithms implemented in PyECLOUD are described in the document:
- * [Electron Cloud Studies for CERN Particle Accelerators and Simulation Code Development](http://giadarol.web.cern.ch/giadarol/IadarolaThesis_uploaded_fedoa.pdf) (2014)
+ * [Electron Cloud Studies for CERN Particle Accelerators and Simulation Code Development](http://giadarol.web.cern.ch/giadarol/IadarolaThesis.pdf) (2014)
 
 Other topics (not described in the document above):
  * **Boris tracking algorithm** for accurate simulations in quadrupole fields (as described [here](https://indico.cern.ch/event/310641/contribution/3/attachments/594402/818138/quad_ecloud_meeting_3.pptx))
