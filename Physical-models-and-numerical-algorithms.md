@@ -11,3 +11,5 @@ Other topics (not described in the document above):
  * **Parallelization of the beam dynamics simulations** using the [PyPARIS](https://github.com/PyCOMPLETE/PyPARIS/wiki) tool is described [here](http://indico.cern.ch/event/547910/)
  * **Implementation of magnetic multipoles** is described [here](https://indico.cern.ch/event/637703/)
  * **Correct implementation of the cosine distribution for the emission angle of the secondary electrons** is described [here](https://indico.cern.ch/event/673160/)
+
+An introductory talk on e-cloud effects can be found [here](https://cernbox.cern.ch/index.php/s/iCvUq5SfhObYbO2).
