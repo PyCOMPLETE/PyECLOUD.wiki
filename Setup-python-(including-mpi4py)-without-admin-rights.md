@@ -10,7 +10,7 @@ The following guide shows how to get a complete python installation without admi
     mkdir python_src
     mv Python-2.7.11.tar.xz python_src/
     cd python_src
-    tar xvfJ Python-2.7.11.tar.xz
+    tar xvf Python-2.7.11.tar.xz
     cd Python-2.7.11
     mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
