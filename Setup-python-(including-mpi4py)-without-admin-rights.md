@@ -84,12 +84,13 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 Of course we can add the folder to our PATH or create a shortcut.
 
 **Step 8 (optional):**: At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
-    git clone https://github.com/PyCOMPLETE/PyECLOUD
-    git clone https://github.com/PyCOMPLETE/PyKLU
-    git clone https://github.com/PyCOMPLETE/PyHEADTAIL
-    git clone https://github.com/PyCOMPLETE/PySUSSIX
-    git clone https://github.com/PyCOMPLETE/PyPIC
-    git clone https://github.com/PyCOMPLETE/NAFFlib
+    
+    git clone https://github.com/PyCOMPLETE/PyECLOUD  
+    git clone https://github.com/PyCOMPLETE/PyKLU  
+    git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
+    git clone https://github.com/PyCOMPLETE/PySUSSIX  
+    git clone https://github.com/PyCOMPLETE/PyPIC  
+    git clone https://github.com/PyCOMPLETE/NAFFlib  
 
     cd PyPIC
     make
@@ -101,7 +102,7 @@ Of course we can add the folder to our PATH or create a shortcut.
     ./setup_pyecloud
 
     cd ../PyKLU
-./install
+    ./install
 
     cd ../PySUSSIX/
     ./install 
