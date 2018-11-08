@@ -84,9 +84,28 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 Of course we can add the folder to our PATH or create a shortcut.
 
 **Step 8 (optional):**: At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+    git clone https://github.com/PyCOMPLETE/PyECLOUD
+    git clone https://github.com/PyCOMPLETE/PyKLU
+    git clone https://github.com/PyCOMPLETE/PyHEADTAIL
+    git clone https://github.com/PyCOMPLETE/PySUSSIX
+    git clone https://github.com/PyCOMPLETE/PyPIC
+    git clone https://github.com/PyCOMPLETE/NAFFlib
 
-    wget http://giadarol.web.cern.ch/giadarol/download_and_install_PyECPyHT.sh
-    sh download_and_install_PyECPyHT.sh
+    cd PyPIC
+    make
+
+    cd ../PyHEADTAIL
+    make
+
+    cd ../PyECLOUD
+    ./setup_pyecloud
+
+    cd ../PyKLU
+./install
+
+    cd ../PySUSSIX/
+    ./install 
+
 
 For the **CERN linux servers** (lxplus-lxbatch): when compiling PySUSSIX (with f2py) we found that some libraries were missing. The problem could be solved by:
 
