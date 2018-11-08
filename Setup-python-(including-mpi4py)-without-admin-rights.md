@@ -90,13 +90,17 @@ Of course we can add the folder to our PATH or create a shortcut.
     git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
     git clone https://github.com/PyCOMPLETE/PySUSSIX  
     git clone https://github.com/PyCOMPLETE/PyPIC  
-    git clone https://github.com/PyCOMPLETE/NAFFlib  
+    git clone https://github.com/PyCOMPLETE/NAFFlib
+    git clone https://github.com/PyCOMPLETE/PyPARIS  
 
     cd PyPIC
     make
 
     cd ../PyHEADTAIL
     make
+    cd ..
+    mv PyHEADTAIL PyHEADTAIL_inst
+    mv PyHEADTAIL_inst/PyHEADTAIL .
 
     cd ../PyECLOUD
     ./setup_pyecloud
@@ -106,6 +110,9 @@ Of course we can add the folder to our PATH or create a shortcut.
 
     cd ../PySUSSIX/
     ./install 
+    
+    cd ../NAFFlib
+    make py2
 
 
 For the **CERN linux servers** (lxplus-lxbatch): when compiling PySUSSIX (with f2py) we found that some libraries were missing. The problem could be solved by:
