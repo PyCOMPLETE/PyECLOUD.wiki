@@ -87,7 +87,7 @@ Of course we can add the folder to our PATH or create a shortcut.
     
     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
     mkdir fftw
-    cd ffw
+    cd fftw
     wget http://www.fftw.org/fftw-3.3.8.tar.gz
     tar -xvf fftw-3.3.8.tar.gz
     cd fftw-3.3.8
