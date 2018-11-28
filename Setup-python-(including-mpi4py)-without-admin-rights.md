@@ -58,7 +58,7 @@ we get:
 
 **Step 7 (optional):** Installing mpi4pi
 
-I we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
+We do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
 
      cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
      wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
@@ -83,7 +83,7 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 
 Of course we can add the folder to our PATH or create a shortcut.
 
-**Step 9 (optional):**: Install fftw
+**Step 8 (optional):** Install fftw
     
     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
     mkdir fftw
@@ -95,7 +95,7 @@ Of course we can add the folder to our PATH or create a shortcut.
     make CFLAGS=-fPIC
     make install
     
-**Step 9 (optional):**: At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+**Step 9 (optional):** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
     
     git clone https://github.com/PyCOMPLETE/PyECLOUD  
     git clone https://github.com/PyCOMPLETE/PyKLU  
