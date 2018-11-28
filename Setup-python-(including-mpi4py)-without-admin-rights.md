@@ -21,7 +21,7 @@ The following guide shows how to get a complete python installation without admi
 
      cd ..
      cd python_src
-     curl -O https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
+     curl -LO https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
      tar -zxvf virtualenv-15.0.0.tar.gz
      cd virtualenv-15.0.0
      /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python setup.py install
