@@ -114,7 +114,7 @@ Of course we can add the folder to our PATH or create a shortcut.
     mv PyHEADTAIL PyHEADTAIL_inst
     mv PyHEADTAIL_inst/PyHEADTAIL .
 
-    cd ../PyECLOUD
+    cd PyECLOUD
     ./setup_pyecloud
 
     cd ../PyKLU
