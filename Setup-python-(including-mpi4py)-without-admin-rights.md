@@ -83,19 +83,8 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 
 Of course we can add the folder to our PATH or create a shortcut.
 
-**Step 8 (optional):** Install fftw
-    
-    cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
-    mkdir fftw
-    cd fftw
-    wget http://www.fftw.org/fftw-3.3.8.tar.gz
-    tar -xvf fftw-3.3.8.tar.gz
-    cd fftw-3.3.8
-    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/fftw
-    make CFLAGS=-fPIC
-    make install
-    
-**Step 9 (optional):** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+
+**Step 8 (optional):** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
     
     git clone https://github.com/PyCOMPLETE/PyECLOUD  
     git clone https://github.com/PyCOMPLETE/PyKLU  
@@ -123,10 +112,11 @@ Of course we can add the folder to our PATH or create a shortcut.
     cd ../PySUSSIX/
     ./install 
     
-    cd ../NAFFlib
-    export LIBRARY_PATH=$LIBRARY_PATH:/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/fftw/lib
-    export CPATH=$CPATH:/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/fftw/include
+    cd ../NAFFlib/NAFFlib
     make py2
+    cd ../..
+    mv NAFFlib NAFFlib_inst
+    mv NAFFlib_inst/NAFFlib .
 
 
 For the **CERN linux servers** (lxplus-lxbatch): when compiling PySUSSIX (with f2py) we found that some libraries were missing. The problem could be solved by:
