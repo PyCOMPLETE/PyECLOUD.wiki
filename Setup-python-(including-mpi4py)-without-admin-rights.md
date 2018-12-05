@@ -56,7 +56,7 @@ we get:
      pip install matplotlib
      pip install h5py
 
-**Step 7 (optional):** Installing mpi4pi
+**Step 7 (optional):** Installing mpi4py
 
 We do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
 
