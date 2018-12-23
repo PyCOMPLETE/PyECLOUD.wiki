@@ -16,4 +16,4 @@ The input and output of the simulation are described in the:
 Documents describing the physical models and algorithms implemented in PyECLOUD are collected in the page:
  * [[Physical models and numerical algorithms]]
 
-A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be fond (https://indico.cern.ch/event/772318/)[here]
+A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/)
