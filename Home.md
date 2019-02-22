@@ -10,7 +10,7 @@ PyECLOUD relies on the [PyPIC](https://github.com/PyCOMPLETE/PyPIC) library (cre
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
-A simple example buildup simulation and some instructions can be found at:
+A simple example of buildup simulation and some instructions can be found at:
 * https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
 
 The input and output of the simulation are described in the:
