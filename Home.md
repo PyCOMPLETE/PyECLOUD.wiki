@@ -22,5 +22,5 @@ A checkpointing feature can be used for recovery of aborted simulations. Details
 A simple example of buildup simulation and some instructions can be found at:
 * https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
 
-An example to run coupled-bunch instability simulations can be found at
+An example on how to run a coupled-bunch instability simulation can be found at
 * https://github.com/lmether/PyECLOUD_coupled_bunch_example
