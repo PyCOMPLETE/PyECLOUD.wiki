@@ -10,9 +10,6 @@ PyECLOUD relies on the [PyPIC](https://github.com/PyCOMPLETE/PyPIC) library (cre
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
-A simple example of buildup simulation and some instructions can be found at:
-* https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
-
 The input and output of the simulation are described in the:
 * [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
 
@@ -20,3 +17,10 @@ Documents describing the physical models and algorithms implemented in PyECLOUD 
  * [[Physical models and numerical algorithms]]
 
 A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/).
+
+
+A simple example of buildup simulation and some instructions can be found at:
+* https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
+
+An example to run coupled-bunch instability simulations can be found at
+* https://github.com/lmether/PyECLOUD_coupled_bunch_example
