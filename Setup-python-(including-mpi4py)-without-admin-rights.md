@@ -62,7 +62,7 @@ We do not have an MPI installation we need to get one (for CERN users: skip this
 
      cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
      wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
-     tar jxf openmpi-1.10.2.tar.bz
+     tar jxf openmpi-1.10.2.tar.bz2
      cd openmpi-1.10.2
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
      make all install
