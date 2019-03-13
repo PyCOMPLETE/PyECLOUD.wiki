@@ -89,7 +89,6 @@ Of course we can add the folder to our PATH or create a shortcut.
     git clone https://github.com/PyCOMPLETE/PyECLOUD  
     git clone https://github.com/PyCOMPLETE/PyKLU  
     git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
-    git clone https://github.com/PyCOMPLETE/PySUSSIX  
     git clone https://github.com/PyCOMPLETE/PyPIC  
     git clone https://github.com/PyCOMPLETE/NAFFlib
     git clone https://github.com/PyCOMPLETE/PyPARIS  
@@ -108,9 +107,6 @@ Of course we can add the folder to our PATH or create a shortcut.
 
     cd ../PyKLU
     ./install
-
-    cd ../PySUSSIX/
-    ./install 
     
     cd ../NAFFlib/NAFFlib
     make py2
