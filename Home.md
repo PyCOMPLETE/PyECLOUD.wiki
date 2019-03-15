@@ -1,6 +1,6 @@
 [PyECLOUD](https://github.com/PyCOMPLETE/PyECLOUD) is a **2D macro-particle code** for the simulation of **electron cloud** effects in particle accelerators. It can be used for different purposes:
 * in stand-alone mode for the simulation of the **e-cloud buildup** at a certain section of an accelerator (in this case the beam is rigid and feels no effect from the cloud);
-* in combination with the [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) code for the simulation of the **e-cloud effects on the beam dynamics**; 
+* in combination with the [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) code for the simulation of the **e-cloud effects on the beam dynamics**, in particular single-bunch and coupled-bunch instabilities; 
 * in combination with the [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) code for the simulation of the **fast beam-ion instability**. More information on this mode is available [[here|Simulation of Fast Beam Ion Instabilities]].
 
 An overview on PyECLOUD's history and main features can be found [here](https://indico.cern.ch/event/580885/).
