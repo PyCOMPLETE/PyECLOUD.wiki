@@ -50,7 +50,7 @@ cd ..
 mv PyHEADTAIL PyHEADTAIL_inst
 mv PyHEADTAIL_inst/PyHEADTAIL .
     
-cd ../NAFFlib/NAFFlib
+cd NAFFlib/NAFFlib
 make py2
 cd ../..
 mv NAFFlib NAFFlib_inst
