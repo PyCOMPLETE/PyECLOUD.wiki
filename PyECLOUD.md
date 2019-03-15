@@ -21,6 +21,8 @@ All these libraries should be installed to be able to run all examples and tests
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
+## Documentations
+
 The input and output of the simulation are described in the:
 * [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
 
@@ -29,6 +31,7 @@ Documents describing the physical models and algorithms implemented in PyECLOUD 
 
 A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/).
 
+## Examples and tutorials
 
 A simple example of buildup simulation and some instructions can be found at:
 * https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
