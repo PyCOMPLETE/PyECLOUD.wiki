@@ -21,8 +21,9 @@ Different options can be used to setup the working environment:
 * On Ubuntu is is possible to install the required packages following the instruction here:
    * [[Install PyECLOUD on Ubuntu]]
 
-PyECLOUD relies on other two CERN developed modules, namely **PyPIC** and **PyKLU** (python wrapper to the KLU solver within [suitesparse](http://faculty.cse.tamu.edu/davis/suitesparse.html) library). The full set of codes can be cloned from GitHub and installed with the following instructions:
-
+## Install PyECLOUD and its friend libraries:
+For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
+```
     git clone https://github.com/PyCOMPLETE/PyECLOUD
     git clone https://github.com/PyCOMPLETE/PyKLU
     git clone https://github.com/PyCOMPLETE/PyPIC
@@ -35,3 +36,4 @@ PyECLOUD relies on other two CERN developed modules, namely **PyPIC** and **PyKL
 
     cd ../PyKLU
     ./install
+```
