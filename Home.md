@@ -21,7 +21,7 @@ All these libraries should be installed to be able to run all examples and tests
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
-## Documentations
+## Documentation
 
 The input and output of the simulation are described in the:
 * [PyECLOUD reference manual](https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
