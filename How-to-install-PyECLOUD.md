@@ -1,4 +1,4 @@
-## Dependencies:
+## Dependencies
 
 PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
 
