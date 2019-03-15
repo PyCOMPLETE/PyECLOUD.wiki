@@ -37,3 +37,22 @@ cd ../PyECLOUD
 cd ../PyKLU
 ./install
 ```
+To simulate the e-cloud effects on beam dynamics you will also need:
+``` 
+git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
+git clone https://github.com/PyCOMPLETE/NAFFlib
+git clone https://github.com/PyCOMPLETE/PyPARIS  
+
+cd ../PyHEADTAIL
+make
+cd ..
+mv PyHEADTAIL PyHEADTAIL_inst
+mv PyHEADTAIL_inst/PyHEADTAIL .
+    
+cd ../NAFFlib/NAFFlib
+make py2
+cd ../..
+mv NAFFlib NAFFlib_inst
+mv NAFFlib_inst/NAFFlib .
+cd ..
+```
