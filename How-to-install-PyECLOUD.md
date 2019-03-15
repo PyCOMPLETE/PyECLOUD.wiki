@@ -1,3 +1,5 @@
+## Dependencies:
+
 PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
 
 To operate it needs the following general **tools and libraries**:
@@ -7,13 +9,14 @@ To operate it needs the following general **tools and libraries**:
  * matplotlib (mainly for examples and tests)
  * cython
  * f2py
+ * mpi4py (in case PyPARIS parallelisation is needed)
 
-The procedure for setting up the environment on Ubuntu is described in the page
-* [[Install PyECLOUD on Ubuntu]]
-
-On SLC 6 it is recommended to install [Anaconda](https://www.continuum.io/downloads) and use pip to install the missing modules. Alternative you can compile and install your python following the instruction here (the step concerning mpi4py can be skipped):
-
-* [[Setup python (including mpi4py) without admin rights]]
+Different options can be used to setup the working environment:
+* It is recommended to install [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) and use pip to install the missing modules. 
+* It is possible to compile and install your python and all required packages following the instruction here:
+   * [[Setup python (including mpi4py) without admin rights]]
+On Ubuntu is is possible to install the required packages following the instruction here:
+   * [[Install PyECLOUD on Ubuntu]]
 
 PyECLOUD relies on other two CERN developed modules, namely **PyPIC** and **PyKLU** (python wrapper to the KLU solver within [suitesparse](http://faculty.cse.tamu.edu/davis/suitesparse.html) library). The full set of codes can be cloned from GitHub and installed with the following instructions:
 
