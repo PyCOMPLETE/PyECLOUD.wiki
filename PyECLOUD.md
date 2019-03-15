@@ -12,6 +12,11 @@ The following libraries are used together with PyECLOUD:
 * **PyKLU**: the [PyKLU library](https://github.com/PyCOMPLETE/PyKLU) can be optionally used to speed-up the Particle In Cell solution.
 * **PyHEADTAIL**: the [PyHEADTAIL library](https://github.com/PyCOMPLETE/PyHEADTAIL) library is used in combination with PyECLOUD to study effects of e-cloud on the beam dynamics (instabilities, incoherent effects).
 * **PyPARIS**: the [PyPARIS library](https://github.com/PyCOMPLETE/PyPARIS) library is used to exploit multiprocess parallelisation to speed-up single-bunch and coupled-bunch instability simulations.
+* **NAFFlib**: the [NAFFlib library](https://github.com/PyCOMPLETE/NAFFlib) used for frequency analysis (e.g. optics calculations).
+
+All these libraries should be installed to be able to run all examples and tests in PyECLOUD.
+
+## How to install PyECLOUD and its friend libraries
 
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
