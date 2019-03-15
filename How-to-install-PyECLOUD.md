@@ -24,16 +24,16 @@ Different options can be used to setup the working environment:
 ## Install PyECLOUD and its friend libraries:
 For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
 ```
-    git clone https://github.com/PyCOMPLETE/PyECLOUD
-    git clone https://github.com/PyCOMPLETE/PyKLU
-    git clone https://github.com/PyCOMPLETE/PyPIC
-    
-    cd PyPIC
-    make
+git clone https://github.com/PyCOMPLETE/PyECLOUD
+git clone https://github.com/PyCOMPLETE/PyKLU
+git clone https://github.com/PyCOMPLETE/PyPIC
 
-    cd ../PyECLOUD
-    ./setup_pyecloud
+cd PyPIC
+make
 
-    cd ../PyKLU
-    ./install
+cd ../PyECLOUD
+./setup_pyecloud
+
+cd ../PyKLU
+./install
 ```
