@@ -20,7 +20,6 @@ The following guide shows how to get a complete python installation without admi
 **Step 3:** We install virtualenv
 
      cd ..
-     cd python_src
      curl -LO https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
      tar -zxvf virtualenv-15.0.0.tar.gz
      cd virtualenv-15.0.0
