@@ -17,6 +17,15 @@ The following guide shows how to get a complete python installation without admi
     make
     make install
 
+In order to be able to use pip at a later stage, python needs to be compiled with ssl support. Please check that this is the case:
+
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python
+    import ssl
+
+In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
+
+
+
 **Step 3:** We install virtualenv
 
      cd ..
