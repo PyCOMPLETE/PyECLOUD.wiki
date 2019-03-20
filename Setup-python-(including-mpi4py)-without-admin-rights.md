@@ -78,6 +78,7 @@ we get:
      pip install scipy
      pip install cython
      pip install ipython
+     pip install jupyter
      pip install matplotlib
 
 **Step 7 (optional):** Installing mpi4py
