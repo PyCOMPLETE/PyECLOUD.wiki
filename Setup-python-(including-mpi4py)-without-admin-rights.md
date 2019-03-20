@@ -96,10 +96,14 @@ If you don't need parallel hdf5 I/O you can just:
    
     pip install h5py
 
-Instead in case you need parallel hdf5 I/O
+Instead in case you need parallel hdf5 I/O and you want to compile your own hdf5 library:
 
-
-
+    wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.4.tar.bz2
+    cd hdf5-1.10.5/
+    ./configure --prefix=/home/giadarol/pyenv2.7/hdf5lib --enable-parallel --enable-shared
+    make
+    make install
+    CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/home/giadarol/pyenv2.7/hdf5lib pip install --no-binary=h5py h5py
 
 **Step 9:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
     
