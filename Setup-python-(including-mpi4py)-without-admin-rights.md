@@ -22,6 +22,7 @@ In order to be able to use pip at a later stage, python needs to be compiled wit
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python
     import ssl
 
+In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
 
 In order to be able to use jupyter notebooks at a later stage, python needs to be compiled with sqlite3 support. Please check that this is the case:
 
@@ -29,6 +30,13 @@ In order to be able to use jupyter notebooks at a later stage, python needs to b
     import sqlite3
 
 In case this gives an exception, please install sqlite library and recompile python (in Ubuntu this can be done by sudo apt install libsqlite3-dev).
+
+In order to be able to use ipython --pylab at a later stage, python needs to be compiled with tk support. Please check that this is the case:
+
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python
+    import _tkinter
+
+In case this gives an exception, please install tk library and recompile python (in Ubuntu this can be done by sudo apt install tklib; sudo apt install tk-dev ).
 
 
 
