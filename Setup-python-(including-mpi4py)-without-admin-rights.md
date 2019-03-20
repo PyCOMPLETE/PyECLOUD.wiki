@@ -62,7 +62,6 @@ we get:
      pip install cython
      pip install ipython
      pip install matplotlib
-     pip install h5py
 
 **Step 7 (optional):** Installing mpi4py
 
@@ -92,7 +91,17 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 Of course we can add the folder to our PATH or create a shortcut.
 
 
-**Step 8 (optional):** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
+**Step 8:** Install h5py:
+If you don't need parallel hdf5 I/O you can just:
+   
+    pip install h5py
+
+Instead in case you need parallel hdf5 I/O
+
+
+
+
+**Step 9:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
     
     git clone https://github.com/PyCOMPLETE/PyECLOUD  
     git clone https://github.com/PyCOMPLETE/PyKLU  
