@@ -57,8 +57,3 @@ mv NAFFlib NAFFlib_inst
 mv NAFFlib_inst/NAFFlib .
 cd ..
 ```
-
-To use parallelisation using multiprocessing install the PyPARIS library:
-``` 
-git clone https://github.com/PyCOMPLETE/PyPARIS
-```
