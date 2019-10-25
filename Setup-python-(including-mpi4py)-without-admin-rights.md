@@ -116,7 +116,8 @@ If you don't need parallel hdf5 I/O you can just:
 
 Instead in case you need parallel hdf5 I/O and you want to compile your own hdf5 library:
 
-    wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.4.tar.bz2
+    wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.5.tar.bz2
+    tar jxf hdf5-1.10.5.tar.bz2
     cd hdf5-1.10.5/
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/hdf5lib --enable-parallel --enable-shared
     make
