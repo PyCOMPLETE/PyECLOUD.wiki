@@ -1,4 +1,4 @@
-This page describes how to download and install the Python 3 version in the test period **Dec 2019 - Jan 2020**.
+This page describes how to download and install the Python 3 version in the **test period Dec 2019 - Jan 2020**.
 After this test period the Python 3 version will become the default and the only one to be maintained.
 
 ### Activate your python 3 installation
