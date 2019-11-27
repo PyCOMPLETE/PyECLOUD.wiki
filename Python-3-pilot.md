@@ -12,7 +12,7 @@ git clone https://github.com/pycomplete/PyKLU
 
 ### Checkout Python 3 version and compile
 
-PyKLU is natively compatible with Python 3
+
 ```
 cd PyECLOUD
 git checkout v8.2.0_python3 
@@ -22,6 +22,7 @@ cd PyPIC
 git checkout v2.4.4_python3 
 cd ..
 ```
+PyKLU is natively compatible with Python 3
 
 ### Compile
 ```
