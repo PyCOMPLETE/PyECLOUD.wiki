@@ -8,6 +8,10 @@ bash minic3.sh
 (when prompted provide installation path, in my case /Users/giadarol/Desktop/PyFRIENDS/miniconda3)
 
 ```
+source /Users/giadarol/Desktop/PyFRIENDS/miniconda3/bin/activate
+```
+
+```
 conda install -c anaconda gcc 
 conda install -c anaconda gfortran_osx-64 
 ```
@@ -19,4 +23,3 @@ pip install matplotlib
 pip install cython
 pip install h5py
 ```
-
