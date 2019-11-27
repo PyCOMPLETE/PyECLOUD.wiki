@@ -13,7 +13,8 @@ git clone https://github.com/pycomplete/PyPIC
 git clone https://github.com/pycomplete/PyKLU
 ```
 
-### Checkout Python 3 version (needed only during test period, as the python 2 version remains the default)
+### Checkout Python 3 version
+(needed only during test period, in which the python 2 version remains the default)
 
 
 ```
