@@ -11,6 +11,8 @@ source ~/miniconda3/bin/activate
 git clone https://github.com/pycomplete/PyECLOUD
 git clone https://github.com/pycomplete/PyPIC
 git clone https://github.com/pycomplete/PyKLU
+git clone https://github.com/pycomplete/PyPARIS
+git clone https://github.com/pycomplete/PyPARIS_sim_class
 ```
 
 ### Checkout Python 3 version
@@ -25,6 +27,16 @@ cd ..
 cd PyPIC
 git checkout v2.4.4_python3 
 cd ..
+
+cd PyPARIS
+git checkout v2.4.1_python3
+cd ..
+
+cd PyPARIS_sim_class
+git checkout v1.2.4_python3
+cd ..
+
+
 ```
 PyKLU is natively compatible with Python 3
 
