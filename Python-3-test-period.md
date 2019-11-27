@@ -13,6 +13,7 @@ git clone https://github.com/pycomplete/PyPIC
 git clone https://github.com/pycomplete/PyKLU
 git clone https://github.com/pycomplete/PyPARIS
 git clone https://github.com/pycomplete/PyPARIS_sim_class
+git clone https://github.com/pycomplete/PyPARIS_CoupledBunch_sim_class
 ```
 
 ### Checkout Python 3 version
@@ -34,6 +35,10 @@ cd ..
 
 cd PyPARIS_sim_class
 git checkout v1.2.4_python3
+cd ..
+
+cd PyPARIS_CoupledBunch_sim_class
+git checkout v1.0.0_python3
 cd ..
 
 
