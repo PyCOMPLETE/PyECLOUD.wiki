@@ -41,7 +41,7 @@ In order to be able to use ipython --pylab at a later stage, python needs to be 
 In case this gives an exception, please install tk library and recompile python (in Ubuntu this can be done by sudo apt install tklib; sudo apt install tk-dev ).
 
 
-**Step 4:** We create our virtual environment
+**Step 3:** We create our virtual environment
 
     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3
     mkdir venvs
@@ -49,7 +49,7 @@ In case this gives an exception, please install tk library and recompile python 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3 -m venv py3
              
 
-**Step 5:** We activate our brand new virtual environment
+**Step 4:** We activate our brand new virtual environment
 ```
 source /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/activate
 ```
@@ -65,10 +65,10 @@ we get:
  
      pip install numpy scipy cython ipython matplotlib
 
-**Step 7 (option 1):** Activate MPI
+**Step 5 (option 1):** Activate MPI
 On certain machines an MPI installation can be activated using ```module load``` (it is the case for CERN lxplus and CERN HPC cluster) or ```mpi_selector``` (it is the case for the INFN-CNAF cluster)
 
-**Step 7 (option 2):** Install MPI
+**Step 5 (option 2):** Install MPI
 If we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
 
      cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
@@ -78,13 +78,13 @@ If we do not have an MPI installation we need to get one (for CERN users: skip t
     ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
      make all install
 
-We set the environment variable for the MPI compiler:
+We set the environment variable for the MPI compiler (pip will use the compiler pointed by your MPICC variable to compile mpi4py):
 
     export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpicc
 
 At this point be careful not to have other MPI paths in your environment (for example set in your .bashrc)
 
-pip will use the compiler pointed by your MPICC variable to compile mpi4py:
+**Step 6:** Install MPI
 
     pip install mpi4py
 
