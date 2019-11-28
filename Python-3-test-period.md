@@ -65,4 +65,15 @@ cd ..
 cd PyHEADTAIL
 make
 cd ..
+
+cd NAFFlib
+make
+cd ..
 ```
+
+### Include the packages in your PYTHONPATH
+I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3
+```
+export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
+``` 
