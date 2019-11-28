@@ -65,9 +65,11 @@ we get:
  
      pip install numpy scipy cython ipython matplotlib
 
-**Step 7 (optional):** Installing mpi4py
+**Step 7 (option 1):** Activate MPI
+On certain machines an MPI installation can be activated using ```module load``` (it is the case for CERN lxplus and CERN HPC cluster) or ```mpi_selector``` (it is the case for the INFN-CNAF cluster)
 
-We do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
+**Step 7 (option 2):** Install MPI
+If we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
 
      cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
      wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
