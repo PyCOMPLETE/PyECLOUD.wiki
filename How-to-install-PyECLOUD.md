@@ -23,44 +23,47 @@ Different options can be used to setup the working environment:
 
 ## Install PyECLOUD and its friend libraries:
 For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
+
+### Clone tools from repositories 
 ```
-git clone https://github.com/PyCOMPLETE/PyECLOUD
-git clone https://github.com/PyCOMPLETE/PyKLU
-git clone https://github.com/PyCOMPLETE/PyPIC
+git clone https://github.com/pycomplete/PyECLOUD
+git clone https://github.com/pycomplete/PyPIC
+git clone https://github.com/pycomplete/PyKLU
+git clone https://github.com/pycomplete/PyHEADTAIL
+git clone https://github.com/pycomplete/NAFFlib
+git clone https://github.com/pycomplete/PyPARIS
+git clone https://github.com/pycomplete/PyPARIS_sim_class
+git clone https://github.com/pycomplete/PyPARIS_CoupledBunch_sim_class
+```
+
+
+### Compile
+```
+cd PyECLOUD
+./setup_pyecloud
+cd ..
 
 cd PyPIC
 make
+cd ..
 
-cd ../PyECLOUD
-./setup_pyecloud
-
-cd ../PyKLU
+cd PyKLU
 ./install
 cd ..
-```
-To simulate the e-cloud effects on beam dynamics you will also need:
-``` 
-git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
-git clone https://github.com/PyCOMPLETE/NAFFlib
-git clone https://github.com/PyCOMPLETE/PyPARIS  
 
 cd PyHEADTAIL
 make
 cd ..
-mv PyHEADTAIL PyHEADTAIL_inst
-mv PyHEADTAIL_inst/PyHEADTAIL .
-    
+
 cd NAFFlib/NAFFlib
-make py2
-cd ../..
-mv NAFFlib NAFFlib_inst
-mv NAFFlib_inst/NAFFlib .
+make
 cd ..
 ```
 
 ### Include the packages in your PYTHONPATH
-(I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3)
+I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3
 ```
 export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
 export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
 ``` 
+
