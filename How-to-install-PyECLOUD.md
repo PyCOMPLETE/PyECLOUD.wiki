@@ -11,7 +11,7 @@ To operate it needs the following general **tools and libraries**:
  * f2py
  * mpi4py (in case PyPARIS parallelisation is needed)
 
-## Preparation of your the python environment
+## Preparation of your python environment
 If you are already working with the [python scipy stack](https://www.scipy.org/stackspec.html) you can skip this section
 
 Different options can be used to setup the working environment:
@@ -57,3 +57,10 @@ mv NAFFlib NAFFlib_inst
 mv NAFFlib_inst/NAFFlib .
 cd ..
 ```
+
+### Include the packages in your PYTHONPATH
+(I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3)
+```
+export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
+``` 
