@@ -46,7 +46,7 @@ cd PyPARIS_CoupledBunch_sim_class
 git checkout v1.0.0_python3
 cd ..
 ```
-PyKLU and NAFFlin are natively compatible with Python 3
+PyKLU and NAFFlib are natively compatible with Python 3
 
 ### Compile
 ```
