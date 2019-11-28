@@ -103,7 +103,7 @@ If you don't need parallel hdf5 I/O you can just:
    
     pip install h5py
 
-Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf5 library:
+Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf5 library (N.B. this is NOT needed for PyPARIS simulations):
 
     wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.5.tar.bz2
     tar jxf hdf5-1.10.5.tar.bz2
