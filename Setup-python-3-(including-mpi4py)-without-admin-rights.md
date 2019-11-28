@@ -65,11 +65,22 @@ we get:
  
      pip install numpy scipy cython ipython matplotlib
 
-**Step 5 (option 1) - Activate MPI:**
+**Steps 5 and 6 are required only to run parallel simulations using MPI.**
+
+**Step 5 - Check that MPI is available:**
+
+You can use the following commands to check that an MPI installation is available
+```
+which mpicc
+which mpiexec
+```
+In case it is not, please activate one (Step 5.a) or install one (Step 5.b)/
+
+**Step 5.a - Activate MPI:**
 
 On certain machines an MPI installation can be activated using ```module load``` (it is the case for CERN lxplus and CERN HPC cluster) or ```mpi_selector``` (it is the case for the INFN-CNAF cluster)
 
-**Step 5 (option 2) - Install MPI:**
+**Step 5.b - Install MPI:**
 
 If we do not have an MPI installation we need to get one:
 
@@ -97,7 +108,7 @@ _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding
 Of course we can add the folder to our PATH or create a shortcut.
 
 
-**Step 8:** Install h5py:
+**Step 7:** Install h5py:
 
 If you don't need parallel hdf5 I/O you can just:
    
@@ -113,7 +124,7 @@ Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf
     make install
     CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib pip install --no-binary=h5py h5py
 
-**Step 9:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment.
+**Step 8:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment.
 
 A couple of references that helped with this task:
 
