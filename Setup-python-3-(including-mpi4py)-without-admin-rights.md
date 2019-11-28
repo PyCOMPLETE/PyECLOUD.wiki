@@ -2,7 +2,7 @@ The following guide shows how to get a complete python installation without admi
 
 **Step 1:** We move to the folder where we want to place our installation:
 
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3
 
 **Step 2:** We download, compile and install python:
 
