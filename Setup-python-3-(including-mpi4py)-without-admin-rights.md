@@ -4,7 +4,15 @@ The following guide shows how to get a complete python installation without admi
 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3
 
-**Step 2:** We download, compile and install python:
+**Step 2:** We download the latest version of python 3 from the [python website](https://www.python.org/downloads/source/):
+```    
+mkdir python_src
+cd python_src
+wget https://www.python.org/ftp/python/3.8.0/Python-3.8.0.tar.xz
+tar xvf Python-3.8.0.tar.xz
+``` 
+
+
 
     wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz
     mkdir python_src
