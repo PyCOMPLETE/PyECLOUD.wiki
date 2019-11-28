@@ -63,7 +63,7 @@ we get:
 
 **Step 6**: We use pip to install the python modules that we need
  
-     pip install numpy scipy cython h5py ipython matplotlib
+     pip install numpy scipy cython ipython matplotlib
 
 **Step 7 (optional):** Installing mpi4py
 
