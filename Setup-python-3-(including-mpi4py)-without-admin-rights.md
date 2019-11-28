@@ -65,11 +65,13 @@ we get:
  
      pip install numpy scipy cython ipython matplotlib
 
-**Step 5 (option 1):** Activate MPI
+**Step 5 (option 1) - Activate MPI:**
+
 On certain machines an MPI installation can be activated using ```module load``` (it is the case for CERN lxplus and CERN HPC cluster) or ```mpi_selector``` (it is the case for the INFN-CNAF cluster)
 
-**Step 5 (option 2):** Install MPI
-If we do not have an MPI installation we need to get one (for CERN users: skip this for CNAF cluster):
+**Step 5 (option 2) - Install MPI:**
+
+If we do not have an MPI installation we need to get one:
 
      cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
      wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
@@ -84,7 +86,7 @@ We set the environment variable for the MPI compiler (pip will use the compiler 
 
 At this point be careful not to have other MPI paths in your environment (for example set in your .bashrc)
 
-**Step 6:** Install MPI
+**Step 6:** Install MPI4PY
 
     pip install mpi4py
 
