@@ -21,7 +21,6 @@ git clone https://github.com/pycomplete/PyPARIS_CoupledBunch_sim_class
 ### Checkout Python 3 version
 (needed only during test period, in which the python 2 version remains the default)
 
-
 ```
 cd PyECLOUD
 git checkout v8.2.0_python3 
@@ -47,7 +46,7 @@ cd PyPARIS_CoupledBunch_sim_class
 git checkout v1.0.0_python3
 cd ..
 ```
-PyKLU is natively compatible with Python 3
+PyKLU and NAFFlin are natively compatible with Python 3
 
 ### Compile
 ```
@@ -61,5 +60,9 @@ cd ..
 
 cd PyKLU
 ./install
+cd ..
+
+cd PyHEADTAIL
+make
 cd ..
 ```
