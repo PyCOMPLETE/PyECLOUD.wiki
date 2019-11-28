@@ -19,8 +19,6 @@ Different options can be used to setup the working environment:
    * A simple guide on how to install miniconda is available [here](Install-miniconda)
 * It is possible to compile and install your python and all required packages following the instruction here:
    * [[Setup python (including mpi4py) without admin rights]]
-* On Ubuntu is is possible to install the required packages following the instruction here:
-   * [[Install PyECLOUD on Ubuntu]]
 
 ## Install PyECLOUD and its friend libraries:
 For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
