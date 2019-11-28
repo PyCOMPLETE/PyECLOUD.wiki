@@ -16,7 +16,7 @@ If you are already working with the [python scipy stack](https://www.scipy.org/s
 
 Different options can be used to setup the working environment:
 * It is recommended to install [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) and use pip to install the required packages.
-   * A simple guide is available [here](Install miniconda)
+   * A simple guide is available [here][Install miniconda]
 * It is possible to compile and install your python and all required packages following the instruction here:
    * [[Setup python (including mpi4py) without admin rights]]
 * On Ubuntu is is possible to install the required packages following the instruction here:
