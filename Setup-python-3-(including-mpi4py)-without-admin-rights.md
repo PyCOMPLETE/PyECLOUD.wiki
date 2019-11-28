@@ -74,7 +74,7 @@ You can use the following commands to check that an MPI installation is availabl
 which mpicc
 which mpiexec
 ```
-In case it is not, please activate one (Step 5.a) or install one (Step 5.b)/
+In case it is not, please activate an MPI installation (Step 5.a) or install a new MPI installation (Step 5.b).
 
 **Step 5.a - Activate MPI:**
 
@@ -124,7 +124,7 @@ Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf
     make install
     CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib pip install --no-binary=h5py h5py
 
-**Step 8:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment.
+**Step 8:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL suite following the steps described [here](How-to-install-PyECLOUD#install-pyecloud-and-its-friend-libraries).
 
 A couple of references that helped with this task:
 
