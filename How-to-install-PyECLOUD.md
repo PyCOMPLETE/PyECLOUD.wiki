@@ -12,7 +12,7 @@ To operate it needs the following general **tools and libraries**:
  * mpi4py (in case PyPARIS parallelisation is needed)
 
 ## Preparation of your the python environment
-If you are already working with the [python script stack](https://www.scipy.org/stackspec.html) you can skip this section
+If you are already working with the [python scipy stack](https://www.scipy.org/stackspec.html) you can skip this section
 
 Different options can be used to setup the working environment:
 * It is recommended to install [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) and use pip to install the missing modules. 
