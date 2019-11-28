@@ -50,25 +50,20 @@ In case this gives an exception, please install tk library and recompile python 
              
 
 **Step 5:** We activate our brand new virtual environment
-
-    cd py2.7/bin
-    source ./activate
+```
+source /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/activate
+```
 
 If we type:
     
     which python
 we get:
 
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/virtualenvs/py2.7/bin/python
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/python
 
 **Step 6**: We use pip to install the python modules that we need
  
-     pip install numpy
-     pip install scipy
-     pip install cython
-     pip install h5py
-     pip install ipython
-     pip install matplotlib
+     pip install numpy scipy cython h5py ipython matplotlib
 
 **Step 7 (optional):** Installing mpi4py
 
