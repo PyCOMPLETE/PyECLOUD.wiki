@@ -66,7 +66,7 @@ cd PyHEADTAIL
 make
 cd ..
 
-cd NAFFlib
+cd NAFFlib/NAFFlib
 make
 cd ..
 ```
