@@ -32,7 +32,7 @@ cd ..
 
 cd PyHEADTAIL
 git checkout v1.13.5_python3
-cd .
+cd ..
 
 cd PyPARIS
 git checkout v2.4.1_python3
