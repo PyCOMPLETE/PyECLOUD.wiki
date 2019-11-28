@@ -1,30 +1,3 @@
-Not working!!!!
+The installation of PyECLOUD, PyHEADTAIL and other related libraries on MAC-OS can be difficult due to compatibility issues with compilers and libraries.
 
-```
-curl https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.sh -o minic3.sh
-```
-
-```
-bash minic3.sh
-```
-(when prompted provide installation path, in my case /Users/giadarol/Desktop/PyFRIENDS/miniconda3)
-
-```
-source /Users/giadarol/Desktop/PyFRIENDS/miniconda3/bin/activate
-```
-
-```
-conda install 
-conda install 
-```
-
-```
-pip install numpy
-pip install scipy
-pip install matplotlib
-pip install cython
-pip install h5py
-pip install ipython
-```
-
-git checkout v8.2.0_python3
+The most robust solution is to use a linux virtual machine (Ubuntu is recommended). A recipe to setup a virtual machine can be found [here](https://medium.com/@mannycodes/installing-ubuntu-18-04-on-mac-os-with-virtualbox-ac3b39678602).
