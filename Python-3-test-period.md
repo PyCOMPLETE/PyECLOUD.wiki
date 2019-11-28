@@ -30,7 +30,6 @@ cd PyPIC
 git checkout v2.4.4_python3 
 cd ..
 
-
 cd PyHEADTAIL
 git checkout v1.13.15_python3
 cd .
@@ -46,8 +45,6 @@ cd ..
 cd PyPARIS_CoupledBunch_sim_class
 git checkout v1.0.0_python3
 cd ..
-
-
 ```
 PyKLU is natively compatible with Python 3
 
