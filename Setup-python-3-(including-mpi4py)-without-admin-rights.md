@@ -154,11 +154,6 @@ Instead in case you need parallel hdf5 I/O and you want to compile your own hdf5
     mv NAFFlib NAFFlib_inst
     mv NAFFlib_inst/NAFFlib .
 
-
-For the **CERN linux servers** (lxplus-lxbatch): when compiling PySUSSIX (with f2py) we found that some libraries were missing. The problem could be solved by:
-
-    export LD_LIBRARY_PATH=/afs/cern.ch/sw/lcg/contrib/gcc/4.8.1/x86_64-slc6-gcc48-opt/lib64
-
 A couple of references that helped with this task:
 
 [1] [[https://www.open-mpi.org/faq/?category=building#easy-build]]
