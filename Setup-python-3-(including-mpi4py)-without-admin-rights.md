@@ -16,19 +16,6 @@ make
 make install
 ``` 
 
-
-
-    wget https://www.python.org/ftp/python/2.7.11/Python-2.7.11.tar.xz
-    mkdir python_src
-    mv Python-2.7.11.tar.xz python_src/
-    cd python_src
-    tar xvf Python-2.7.11.tar.xz
-    cd Python-2.7.11
-    mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
-    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27
-    make
-    make install
-
 **Possible issues with ssl:**
 In order to be able to use pip at a later stage, python needs to be compiled with ssl support. Please check that this is the case:
 
