@@ -14,6 +14,10 @@ You will be asked whether you want to make this miniconda the default python ins
 source /home/giadarol/Desktop/PyFRIENDS_python3/miniconda3/bin/activate
 ```
 
+
+Then clone and install PyECLOUD and other packages following the instruction in the page:
+* [[How to install PyECLOUD]]
+
 ### Install the required packages
 ```
 pip install numpy scipy matplotlib h5py cython ipython
