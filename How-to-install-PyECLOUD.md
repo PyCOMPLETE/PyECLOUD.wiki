@@ -19,6 +19,7 @@ Different options can be used to setup the working environment:
    * A simple guide on how to install miniconda is available [here](Install-miniconda)
 * It is possible to compile and install your python and all required packages following the instruction here:
    * [[Setup python (including mpi4py) without admin rights]]
+* Some information for Mac users is available [here](Mac-users)
 
 ## Install PyECLOUD and its friend libraries:
 For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
