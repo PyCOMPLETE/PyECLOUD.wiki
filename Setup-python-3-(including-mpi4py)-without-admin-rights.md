@@ -41,23 +41,13 @@ In order to be able to use ipython --pylab at a later stage, python needs to be 
 In case this gives an exception, please install tk library and recompile python (in Ubuntu this can be done by sudo apt install tklib; sudo apt install tk-dev ).
 
 
-
-**Step 3:** We install virtualenv
-
-     cd ..
-     curl -LO https://pypi.python.org/packages/source/v/virtualenv/virtualenv-15.0.0.tar.gz
-     tar -zxvf virtualenv-15.0.0.tar.gz
-     cd virtualenv-15.0.0
-     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python setup.py install
-     cd ..
-
 **Step 4:** We create our virtual environment
 
-    cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi
-    mkdir virtualenvs
-    cd virtualenvs
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/virtualenv py2.7 [continues]
-             --python=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python27/bin/python
+    cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3
+    mkdir venvs
+    cd venvs
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3 -m venv py3
+             
 
 **Step 5:** We activate our brand new virtual environment
 
