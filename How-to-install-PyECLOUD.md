@@ -22,7 +22,7 @@ Different options can be used to setup the working environment:
 * Some information for Mac users is available [here](Mac-users)
 
 ## Install PyECLOUD and its friend libraries:
-For buildup simulations, only PyECLOUD, PyKLU and PyPIC are required:
+(for buildup simulations, only PyECLOUD, PyKLU and PyPIC are required)
 
 ### Clone tools from repositories 
 ```
