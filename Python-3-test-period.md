@@ -12,6 +12,7 @@ git clone https://github.com/pycomplete/PyECLOUD
 git clone https://github.com/pycomplete/PyPIC
 git clone https://github.com/pycomplete/PyKLU
 git clone https://github.com/pycomplete/PyHEADTAIL
+git clone https://github.com/pycomplete/PyNAFFLIB
 git clone https://github.com/pycomplete/PyPARIS
 git clone https://github.com/pycomplete/PyPARIS_sim_class
 git clone https://github.com/pycomplete/PyPARIS_CoupledBunch_sim_class
