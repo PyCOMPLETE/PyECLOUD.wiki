@@ -73,74 +73,47 @@ On certain machines an MPI installation can be activated using ```module load```
 
 If we do not have an MPI installation we need to get one:
 
-     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/python_src
+     cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python_src
      wget https://www.open-mpi.org/software/ompi/v1.10/downloads/openmpi-1.10.2.tar.bz2
      tar jxf openmpi-1.10.2.tar.bz2
      cd openmpi-1.10.2
-    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi
+    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/openmpi
      make all install
 
 We set the environment variable for the MPI compiler (pip will use the compiler pointed by your MPICC variable to compile mpi4py):
 
-    export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpicc
+    export MPICC=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/openmpi/bin/mpicc
 
 At this point be careful not to have other MPI paths in your environment (for example set in your .bashrc)
 
-**Step 6:** Install MPI4PY
+**Step 6:** Install mpi4py
 
     pip install mpi4py
 
 _Important:_ Python jobs using mpi4py must be run with the mpiexec corresponding to the MPI compiler that has been used. In our case:
 
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi/openmpi/bin/mpiexec
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/openmpi/bin/mpiexec
 
 Of course we can add the folder to our PATH or create a shortcut.
 
 
 **Step 8:** Install h5py:
+
 If you don't need parallel hdf5 I/O you can just:
    
     pip install h5py
 
-Instead in case you need parallel hdf5 I/O and you want to compile your own hdf5 library:
+Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf5 library:
 
     wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.5.tar.bz2
     tar jxf hdf5-1.10.5.tar.bz2
     cd hdf5-1.10.5/
-    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/hdf5lib --enable-parallel --enable-shared
+    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib --enable-parallel --enable-shared
     make
     make install
-    CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi/hdf5lib pip install --no-binary=h5py h5py
+    CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib pip install --no-binary=h5py h5py
 
-**Step 9:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment: 
-    
-    git clone https://github.com/PyCOMPLETE/PyECLOUD  
-    git clone https://github.com/PyCOMPLETE/PyKLU  
-    git clone https://github.com/PyCOMPLETE/PyHEADTAIL  
-    git clone https://github.com/PyCOMPLETE/PyPIC  
-    git clone https://github.com/PyCOMPLETE/NAFFlib
-    git clone https://github.com/PyCOMPLETE/PyPARIS  
-
-    cd PyPIC
-    make
-
-    cd ../PyHEADTAIL
-    make
-    cd ..
-    mv PyHEADTAIL PyHEADTAIL_inst
-    mv PyHEADTAIL_inst/PyHEADTAIL .
-
-    cd PyECLOUD
-    ./setup_pyecloud
-
-    cd ../PyKLU
-    ./install
-    
-    cd ../NAFFlib/NAFFlib
-    make py2
-    cd ../..
-    mv NAFFlib NAFFlib_inst
-    mv NAFFlib_inst/NAFFlib .
+**Step 9:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL environment.
 
 A couple of references that helped with this task:
 
