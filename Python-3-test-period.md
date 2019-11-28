@@ -68,7 +68,7 @@ cd ..
 
 cd NAFFlib/NAFFlib
 make
-cd ..
+cd ../..
 ```
 
 ### Include the packages in your PYTHONPATH
