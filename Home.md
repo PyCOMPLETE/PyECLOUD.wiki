@@ -1,3 +1,9 @@
+**IMPORTANT - Python 3 transition:** Until Jan 2020, Python 2.7 will be the default Python version for PyECLOUD.
+Python 3 version can be dowloaded following the instructions available [here](Python-3-test-period).
+As of Jan 2020, Python 3 will become the only supported python version
+
+***
+
 [PyECLOUD](https://github.com/PyCOMPLETE/PyECLOUD) is a **2D macro-particle code** for the simulation of **electron cloud** effects in particle accelerators. It can be used for different purposes:
 * in stand-alone mode for the simulation of the **e-cloud buildup** at a certain section of an accelerator (in this case the beam is rigid and feels no effect from the cloud);
 * in combination with the [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) code for the simulation of the **e-cloud effects on the beam dynamics**, in particular single-bunch and coupled-bunch instabilities; 
