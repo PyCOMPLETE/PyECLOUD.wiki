@@ -28,8 +28,8 @@ In case this gives an exception, please install ssl library and recompile python
 Check that ctypes is working (will be required for several reasons afterwards):
 
 ```
-    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
-    import ctypes
+/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
+import ctypes
 ```
 
 If you get an error, it is because the ffi library is not installed. 
