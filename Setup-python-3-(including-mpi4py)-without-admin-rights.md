@@ -43,6 +43,7 @@ mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi
 ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi
 make
 make install
+```
 
 The library location needs to be added to our library path:
 ```
