@@ -184,4 +184,4 @@ A couple of references that helped with this task:
 
 [2] [[http://stackoverflow.com/questions/5506110/is-it-possible-to-install-another-version-of-python-to-virtualenv]]
 
-[[3]] [[https://chrisbebek.com/blog/?p=97]]
+[3] [[https://chrisbebek.com/blog/?p=97]]
