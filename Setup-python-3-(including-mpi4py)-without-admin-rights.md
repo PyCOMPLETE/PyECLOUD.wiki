@@ -22,8 +22,11 @@ In order to be able to use pip at a later stage, python needs to be compiled wit
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
     import ssl
 
+In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
+
 **Possible issue with ctypes and libffi:**
 Check that ctypes is working (will be required for several reasons afterwards):
+
 ```
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
     import ctypes
@@ -43,13 +46,22 @@ make install
 
 The library location needs to be added to our library path:
 ```
-export LD_LIBRARY_PATH=/home/HPC/lusabato/sim_workspace_python_3/libffi/lib64:$LD_LIBRARY_PATH
-``
+export LD_LIBRARY_PATH=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi/lib64:$LD_LIBRARY_PATH
+```
 
-The python compilation 
+The python compilation needs some extra flags:
+```
+./configure --prefix=/home/HPC/lusabato/sim_workspace_python_3/python3 LDFLAGS="-L/home/HPC/lusabato/sim_workspace_python_3/libffi/lib/../lib64" CFLAGS="-I/home/HPC/lusabato/sim_workspace_python_3/libffi/include
+```
+The continue as normal:
+```
+make
+make install
+```
+ 
 
 
-In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
+
 
 **Possible issues with sqlite3:**
 In order to be able to use jupyter notebooks at a later stage, python needs to be compiled with sqlite3 support. Please check that this is the case:
@@ -158,3 +170,5 @@ A couple of references that helped with this task:
 [1] [[https://www.open-mpi.org/faq/?category=building#easy-build]]
 
 [2] [[http://stackoverflow.com/questions/5506110/is-it-possible-to-install-another-version-of-python-to-virtualenv]]
+
+[[3]] [[https://chrisbebek.com/blog/?p=97]]
