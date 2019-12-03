@@ -22,6 +22,33 @@ In order to be able to use pip at a later stage, python needs to be compiled wit
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
     import ssl
 
+**Possible issue with ctypes and libffi:**
+Check that ctypes is working (will be required for several reasons afterwards):
+```
+    /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python3/bin/python3
+    import ctypes
+```
+
+If you get an error, it is because the ffi library is not installed. 
+You can download and install the library as follows:
+```
+cd /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/python_src
+wget ftp://sourceware.org/pub/libffi/libffi-3.3.tar.gz
+tar -xvf libffi-3.3.tar.gz
+cd libffi-3.3/
+mkdir /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi
+./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi
+make
+make install
+
+The library location needs to be added to our library path:
+```
+export LD_LIBRARY_PATH=/home/HPC/lusabato/sim_workspace_python_3/libffi/lib64:$LD_LIBRARY_PATH
+``
+
+The python compilation 
+
+
 In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
 
 **Possible issues with sqlite3:**
