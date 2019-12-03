@@ -165,6 +165,17 @@ Instead, in case you need parallel hdf5 I/O and you want to compile your own hdf
     make install
     CC=/usr/bin/mpicc HDF5_MPI="ON" HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib pip install --no-binary=h5py h5py
 
+In case you don't have libhdf5 installed, but you don't need parallel IO (PyPARIS case), you can:
+
+    wget https://support.hdfgroup.org/ftp/HDF5/current/src/hdf5-1.10.5.tar.bz2
+    tar jxf hdf5-1.10.5.tar.bz2
+    cd hdf5-1.10.5/
+    ./configure --prefix=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib --enable-shared
+    make
+    make install
+    HDF5_DIR=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/hdf5lib pip install --no-binary=h5py h5py
+
+
 **Step 8:** At this point we are able to download and install the PyECLOUD-PyHEADTAIL suite following the steps described [here](How-to-install-PyECLOUD#install-pyecloud-and-its-friend-libraries).
 
 A couple of references that helped with this task:
