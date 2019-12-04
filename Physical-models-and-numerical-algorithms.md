@@ -11,7 +11,8 @@ Other topics (not described in the document above):
  * **Parallelization of the beam dynamics simulations** using the [PyPARIS](https://github.com/PyCOMPLETE/PyPARIS/wiki) tool is described [here](http://indico.cern.ch/event/547910/)
  * **Implementation of magnetic multipoles** is described [here](https://indico.cern.ch/event/637703/)
  * **Correct implementation of the cosine distribution for the emission angle of the secondary electrons** is described [here](https://indico.cern.ch/event/673160/)
+ * **Furman Pivi model** is described in [CERN-ACC-NOTE-2019-0029](http://cds.cern.ch/record/2683285) and in the presentation [here](https://indico.cern.ch/event/830024/contributions/3488306/)
+ * **Field calculation using electromagnetic potentials is described [here](https://indico.cern.ch/event/840676/contributions/3532754/)
+ * **Electron-induced ionization of the residual gas (cross-ionization)** is described [here](https://indico.cern.ch/event/835473/contributions/3525107/)
 
 An introductory talk on e-cloud effects can be found [here](https://cernbox.cern.ch/index.php/s/iCvUq5SfhObYbO2).
-
-[[Furman-Pivi]]
