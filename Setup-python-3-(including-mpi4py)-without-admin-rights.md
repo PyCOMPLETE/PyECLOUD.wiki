@@ -23,6 +23,7 @@ In order to be able to use pip at a later stage, python needs to be compiled wit
     import ssl
 
 In case this gives an exception, please install ssl library and recompile python (in Ubuntu this can be done by sudo apt install libssl-dev).
+Information on how to get the ssl library without admin rights can be font [here](https://chrisbebek.com/blog/?p=97).
 
 **Possible issue with ctypes and libffi:**
 Check that ctypes is working (will be required for several reasons afterwards):
