@@ -1,6 +1,6 @@
 Here you find some instruction on how to install miniconda (the recommended environment to run PyECLOUD).
 
-### Download and install the most recent version of Miniconda (from [here](https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh)
+### Download and install the most recent version of Miniconda (from [here](https://repo.anaconda.com/miniconda/))
 Something like:
 ```
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
