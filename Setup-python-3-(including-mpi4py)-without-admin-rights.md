@@ -103,6 +103,18 @@ we get:
 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/python
 
+**Step 4b**: Add libffi library in activate script
+
+Edit the activate script:
+```
+nano /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/activate
+```
+
+Add after the last line:
+```
+export LD_LIBRARY_PATH=/afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/libffi/lib64:$LD_LIBRARY_PATH
+```
+
 **Step 6**: We use pip to install the python modules that we need
  
      pip install numpy scipy cython ipython matplotlib
