@@ -103,9 +103,9 @@ we get:
 
     /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/python
 
-**Step 4b**: Add libffi library in activate script
+**Step 4b**: In case libffi needed to be compiled, add libffi path also in activate script
 
-Edit the activate script:
+To do this, edit the activate script:
 ```
 nano /afs/cern.ch/work/g/giadarol/sim_workspace_mpi_py3/venvs/py3/bin/activate
 ```
