@@ -5,7 +5,7 @@ If you don't have it yet, please install the PyECLOUD-PyHEADTAIL suite following
 Make sure that the packages are in the PYTHON_PATH. They can be added by typing:
 ```
 export FOLDER_WITH_PACKAGES=/home/user/tools
-export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib:$PYTHONPATH
 ```
 
 
