@@ -5,7 +5,7 @@
       * [[Compile your python (py3)|Setup python 3 (including mpi4py) without admin rights]]
       * [[Mac users]]
       * [[Python 3 test period]]
-   * **[[Reference Manual|https://raw.githubusercontent.com/PyCOMPLETE/PyECLOUD/master/doc/reference/reference.pdf]]**
+   * **[[Reference Manual]]**
    * **[[Models & algorithms|Physical models and numerical algorithms]]** 
 
 
