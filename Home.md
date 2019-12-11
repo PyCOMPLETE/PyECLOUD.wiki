@@ -30,7 +30,7 @@ To get started using PyECLOUD, you can install the code following the instructio
 ## Documentation
 
 The input and output of the simulation are described in the:
-* [PyECLOUD reference manual][reference-manual] (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
+* [PyECLOUD reference manual](reference-manual) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
 
 Documents describing the physical models and algorithms implemented in PyECLOUD are collected in the page:
  * [[Physical models and numerical algorithms]]
