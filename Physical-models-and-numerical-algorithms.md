@@ -6,7 +6,7 @@ An overview on **PyECLOUD's history** and main features can be found [here](http
 
 The **physical models and numerical algorithms** implemented in PyECLOUD are described in the documents:
  * **[Electron Cloud Studies for CERN Particle Accelerators and Simulation Code Development](http://giadarol.web.cern.ch/giadarol/IadarolaThesis.pdf)** (2014)
- * **[Evolution of Python Tools for the Simulation of Electron Cloud Effects](http://cds.cern.ch/record/2289165) **(2017)
+ * **[Evolution of Python Tools for the Simulation of Electron Cloud Effects](http://cds.cern.ch/record/2289165)** (2017)
 
 
 ***
