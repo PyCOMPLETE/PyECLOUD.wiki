@@ -1,3 +1,5 @@
+**>>>>> LINKS TO BE CHANGED AFTER MERGE <<<<<**
+
 PyECLOUD can be used in combination with [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) to simulate in a self-consistent manner the interaction the particle beam circulating in an accelerator ring with multiple e-clouds.
 
 This is done by using the PyECLOUD.PyEC4PyHT module to instantiate e-cloud elements that can be installed in a PyHEADTAIL ring.
@@ -9,6 +11,47 @@ As setting up from scratch such a simulation can be quite cumbersome, we provide
 - [PyPARIS_sim_class](https://github.com/PyCOMPLETE/PyPARIS_sim_class) for single-bunch instability simulations;
 - [PyPARIS_CoupledBunch_sim_class](https://github.com/PyCOMPLETE/PyPARIS_CoupledBunch_sim_class) for coupled-bunch instability simulations.
 
-A simple tutorial on how to setup a single-bunch e-cloud instability simulation can be found [here](Single-bunch-instability-simulation-step-by-step).
+A simple procedure on how to setup a single-bunch e-cloud instability simulation is illustrated in the following:
+
+If you don't have it yet, please install the PyECLOUD-PyHEADTAIL suite following the instruction available [here](How-to-install-PyECLOUD). We assume that the tools are installed in ```/home/user/tools```.
+
+Make sure that the packages are in the PYTHON_PATH. They can be added by typing:
+```
+export FOLDER_WITH_PACKAGES=/home/user/tools
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib:$PYTHONPATH
+```
+
+Create a folder for the simulation:
+```
+mkdir /home/user/Desktop/simulation
+cd simulation
+```
+
+Copy one of the example simulations of PyPARIS_sim_class:
+```
+cp /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_synchrotron/* .
+```
+
+The simulation configuration can be changed by editing the input file Simulation_parameters.py.
+A detailed description of the different parameters can be found [here](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/arbitrary_synchrotron/Simulation_parameters_doc.md).
+
+To run the simulation on a single CPU-core, execute:
+```
+bash 000_run_serial.sh
+```
+
+To run the simulation on multiple CPU-core on a single compute (node) using python-multiprocessing, execute:
+```
+bash 001_run_multiproc.sh
+```
+
+To run the simulation on multiple CPU-core on multiple interconnected computers using python-multiprocessing, execute:
+```
+bash 002_run_MPI.sh
+```
+At the end of the simulation, basic plots of the output results can be made by executing:
+```
+python 004_some_checks.py
+```
 
 
