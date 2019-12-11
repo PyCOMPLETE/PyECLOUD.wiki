@@ -4,5 +4,9 @@ This is done by using the PyECLOUD.PyEC4PyHT module to instantiate e-cloud eleme
 
 These simulations can be computationally very intensive. In order to speed-up the simulation it is possible to resort to parallel computing. This is done by a separate package [PyPARIS](https://github.com/PyCOMPLETE/PyPARIS) which handles the parallelization.
 
+As setting up from scratch such a simulation can be quite cumbersome, we provide simulation packages with ready-to-use simulations, which can be configured through a simple input file:
+
+- [PyPARIS_sim_class](https://github.com/PyCOMPLETE/PyPARIS_sim_class) for single-bunch instability simulations;
+- [PyPARIS_CoupledBunch_sim_class](https://github.com/PyCOMPLETE/PyPARIS_CoupledBunch_sim_class) for coupled-bunch instability simulations.
 
 
