@@ -3,6 +3,10 @@ In this section we will describe how to simulate a single-bunch instability driv
 If you don't have it yet, please install the PyECLOUD-PyHEADTAIL suite following the instruction available [here](How-to-install-PyECLOUD). We assume that the tools are installed in '/home/user/tools'
 
 Make sure that the packages are in the PYTHON_PATH. They can be added by typing:
+```
+export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
+```
 
 
 
