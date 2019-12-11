@@ -14,6 +14,9 @@ mkdir /home/user/Desktop/simulation
 cd simulation
 ```
 
+We copy one of the example simulations of PyPARIS_sim_class:
+
+
 
 
 
