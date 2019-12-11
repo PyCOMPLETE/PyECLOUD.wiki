@@ -1,6 +1,6 @@
 An overview on **PyECLOUD's history** and main features can be found [here](https://indico.cern.ch/event/580885/).
 
-An introductory talk on e-cloud effects can be found [here](https://cernbox.cern.ch/index.php/s/iCvUq5SfhObYbO2).
+An introductory talk on **e-cloud effects** can be found [here](https://cernbox.cern.ch/index.php/s/iCvUq5SfhObYbO2).
 
 
 ***
