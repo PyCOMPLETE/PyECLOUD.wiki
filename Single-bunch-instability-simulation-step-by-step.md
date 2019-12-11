@@ -24,9 +24,22 @@ cp /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_sync
 The simulation configuration can be changed by editing the input file Simulation_parameters.py.
 A detailed description of the different parameters can be found [here](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/arbitrary_synchrotron/Simulation_parameters_doc.md).
 
+To run the simulation on a single CPU-core, execute:
+```
+bash 000_run_serial.sh
+```
 
+To run the simulation on multiple CPU-core on a single compute (node) using python-multiprocessing, execute:
+```
+bash 001_run_multiproc.sh
+```
 
-
-
-
+To run the simulation on multiple CPU-core on multiple interconnected computers using python-multiprocessing, execute:
+```
+bash 002_run_MPI.sh
+```
+At the end of the simulation, basic plots of the output results can be made by executing:
+```
+python 004_some_checks.py
+```
 
