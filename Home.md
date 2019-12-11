@@ -39,7 +39,13 @@ A checkpointing feature can be used for recovery of aborted simulations. Details
 
 ## Examples and tutorials
 
+In the follow you can find some tutorials on how to run different types of simulations:
+
+ - [How to simulate e-cloud driven beam instabilities](How-to-perform-PyECLOUD-PyHEADTAIL-simulations)
+
 A tutorial on how to perform PyECLOUD-PyHEADTAIL simulations for e-cloud induced instabilities is available at [here](How-to-perform-PyECLOUD-PyHEADTAIL-simulations).
+
+
 
 A simple example of buildup simulation and some instructions can be found at:
 * https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
