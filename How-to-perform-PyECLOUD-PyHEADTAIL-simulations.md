@@ -9,6 +9,6 @@ As setting up from scratch such a simulation can be quite cumbersome, we provide
 - [PyPARIS_sim_class](https://github.com/PyCOMPLETE/PyPARIS_sim_class) for single-bunch instability simulations;
 - [PyPARIS_CoupledBunch_sim_class](https://github.com/PyCOMPLETE/PyPARIS_CoupledBunch_sim_class) for coupled-bunch instability simulations.
 
-A simple tutorial on how to setup a single-bunch e-cloud instability simulation can be found [here](Tutorial:-single-bunch-instability).
+A simple tutorial on how to setup a single-bunch e-cloud instability simulation can be found [here](Tutorial---single-bunch-instability).
 
 
