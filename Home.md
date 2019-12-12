@@ -39,7 +39,7 @@ A checkpointing feature can be used for recovery of aborted simulations. Details
 
 ## Examples and tutorials
 
-In the follow you can find some tutorials on how to run different types of simulations:
+In the following you can find some tutorials on how to run different types of simulations:
 
  - [How to simulate the e-cloud buildup](How-to-simulate-an-electron-cloud-buildup)
  - [How to simulate e-cloud driven beam instabilities](How-to-perform-PyECLOUD-PyHEADTAIL-simulations)
