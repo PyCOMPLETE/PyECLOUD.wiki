@@ -25,8 +25,8 @@ export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER
 
 Create a folder for the simulation:
 ```
-mkdir /home/user/Desktop/simulation
-cd simulation
+mkdir /home/user/Desktop/ecloud_instab_simulation
+cd ecloud_instab_simulation
 ```
 
 Copy one of the example simulations of PyPARIS_sim_class:
