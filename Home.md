@@ -43,14 +43,3 @@ In the following you can find some tutorials on how to run different types of si
 
  - [How to simulate the e-cloud buildup](How-to-simulate-an-electron-cloud-buildup)
  - [How to simulate e-cloud driven beam instabilities](How-to-perform-PyECLOUD-PyHEADTAIL-simulations)
-
-
-A tutorial on how to perform PyECLOUD-PyHEADTAIL simulations for e-cloud induced instabilities is available at [here](How-to-perform-PyECLOUD-PyHEADTAIL-simulations).
-
-
-
-A simple example of buildup simulation and some instructions can be found at:
-* https://github.com/lgiacome/PyECOLUDexamples/blob/master/README.md
-
-An example on how to run a coupled-bunch instability simulation can be found at:
-* https://github.com/lmether/PyECLOUD_coupled_bunch_example
