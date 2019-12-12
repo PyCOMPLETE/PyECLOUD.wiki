@@ -20,6 +20,16 @@ cp /home/user/tools/PyECLOUD/testing/test_buildup/LHC_ArcDipReal_450GeV_sey1.70_
 ```
 The simulation configuration can be changed by editing the input files. A detailed description of the different parameters can be found in the [reference manual](Reference-Manual).
 
+We get a simple script to run the simulation:
+```
+cp /home/user/tools/PyECLOUD/000_run_simulation.py .
+```
+
+We run the simulation:
+```
+python 000_run_simulation.py
+```
+
 
 
 
