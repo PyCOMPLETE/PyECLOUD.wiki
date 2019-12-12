@@ -27,6 +27,14 @@ All these libraries should be installed to be able to run all examples and tests
 To get started using PyECLOUD, you can install the code following the instructions in the page:
 * [[How to install PyECLOUD]]
 
+
+## Examples and tutorials
+
+In the following you can find some tutorials on how to run different types of simulations:
+
+ - [How to simulate the e-cloud buildup](How-to-simulate-an-electron-cloud-buildup)
+ - [How to simulate e-cloud driven beam instabilities](How-to-perform-PyECLOUD-PyHEADTAIL-simulations)
+
 ## Documentation
 
 The input and output of the simulation are described in the:
@@ -37,9 +45,3 @@ Documents describing the physical models and algorithms implemented in PyECLOUD 
 
 A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/).
 
-## Examples and tutorials
-
-In the following you can find some tutorials on how to run different types of simulations:
-
- - [How to simulate the e-cloud buildup](How-to-simulate-an-electron-cloud-buildup)
- - [How to simulate e-cloud driven beam instabilities](How-to-perform-PyECLOUD-PyHEADTAIL-simulations)
