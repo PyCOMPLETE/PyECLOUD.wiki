@@ -37,11 +37,10 @@ In the following you can find some tutorials on how to run different types of si
 
 ## Documentation
 
-The input and output of the simulation are described in the:
+The input and output of the cloud simulation are described in the:
 * [PyECLOUD reference manual](reference-manual) (for developers: instruction to recompile the manual are provided here: [[How to compile the reference]]).
 
 Documents describing the physical models and algorithms implemented in PyECLOUD are collected in the page:
  * [[Physical models and numerical algorithms]]
 
 A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/).
-
