@@ -39,7 +39,7 @@ git checkout v2.4.1_python3
 cd ..
 
 cd PyPARIS_sim_class
-git checkout  v1.3.0_python3
+git checkout  v1.4.0_python3
 cd ..
 
 cd PyPARIS_CoupledBunch_sim_class
