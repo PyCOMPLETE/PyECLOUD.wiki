@@ -35,7 +35,7 @@ cp /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_sync
 ```
 
 The simulation configuration can be changed by editing the input file Simulation_parameters.py.
-A detailed description of the different parameters can be found [here](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/arbitrary_synchrotron/Simulation_parameters_doc.md).
+A detailed description of the different parameters can be found in a dedicated [documentation page](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/arbitrary_synchrotron/Simulation_parameters_doc.md).
 
 To run the simulation on a single CPU-core, execute:
 ```
