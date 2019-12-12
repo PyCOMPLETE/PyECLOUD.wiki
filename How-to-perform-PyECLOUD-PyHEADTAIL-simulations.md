@@ -46,14 +46,17 @@ To run the simulation on multiple CPU-core on a single compute (node) using pyth
 ```
 bash 001_run_multiproc.sh
 ```
+You can edit the script to increase the number of CPU-cores. 8 cores are advised for this simulation.
 
 To run the simulation on multiple CPU-core on multiple interconnected computers using python-multiprocessing, execute:
 ```
 bash 002_run_MPI.sh
 ```
+You can edit the script to increase the number of CPU-cores. 8 cores are advised for this simulation.
+
+
 At the end of the simulation, basic plots of the output results can be made by executing:
 ```
 python 004_some_checks.py
 ```
-
 
