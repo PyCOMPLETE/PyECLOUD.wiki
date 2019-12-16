@@ -35,7 +35,7 @@ cp /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_sync
 ```
 
 The simulation configuration can be changed by editing the input file Simulation_parameters.py.
-A detailed description of the different parameters can be found in a dedicated [documentation page](https://github.com/PyCOMPLETE/PyPARIS_sim_class/branch/python3_master/Simulation_parameters_doc.md).
+A detailed description of the different parameters can be found in a dedicated [documentation page](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/python3_master/Simulation_parameters_doc.md).
 
 To run the simulation on a single CPU-core, execute:
 ```
@@ -59,4 +59,3 @@ At the end of the simulation, basic plots of the output results can be made by e
 ```
 python 004_some_checks.py
 ```
-
