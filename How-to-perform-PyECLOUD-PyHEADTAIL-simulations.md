@@ -31,7 +31,7 @@ cd ecloud_instab_simulation
 
 Copy one of the example simulations of PyPARIS_sim_class:
 ```
-cp /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_synchrotron/* .
+cp -r /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_synchrotron/* .
 ```
 
 The simulation configuration can be changed by editing the input file Simulation_parameters.py.
