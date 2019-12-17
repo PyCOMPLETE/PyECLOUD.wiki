@@ -1,3 +1,9 @@
+**IMPORTANT - Python 3 transition:** Until Jan 2020, Python 2.7 will be the default Python version for PyECLOUD.
+The Python 3 version can be dowloaded following the instructions available [here](Python-3-test-period).
+As of Jan 2020, Python 3 will become the only supported python version
+
+***
+
 ## Dependencies
 
 PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
@@ -67,4 +73,3 @@ export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
 export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
 ``` 
 (this step will have to be repeated each time you open a new shell, alternative you can put these commands in your bashrc file)
-
