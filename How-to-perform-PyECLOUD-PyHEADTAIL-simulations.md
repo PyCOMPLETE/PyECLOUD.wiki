@@ -1,6 +1,7 @@
 **IMPORTANT - Python 3 transition:** 
 This tutorial refers to the Python 3 version of the PyECLOUD-PyHEADTAIL suite. Until Jan 2020, Python 2.7 will still be the default Python version for PyECLOUD. The Python 3 version can be dowloaded following the instructions available [here](Python-3-test-period).
-**>>>>> LINKS TO BE CHANGED AFTER PYTHON 3 MERGE <<<<<**
+
+**>>>>> IN THIS PAGE THERE ARE LINKS TO BE CHANGED AFTER PYTHON 3 MERGE <<<<<**
 ***
 
 PyECLOUD can be used in combination with [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) to simulate in a self-consistent manner the interaction of the particle beam circulating in an accelerator ring with multiple e-clouds.
