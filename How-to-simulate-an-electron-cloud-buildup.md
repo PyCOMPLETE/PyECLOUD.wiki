@@ -16,7 +16,7 @@ cd ecloud_buildup_simulation
 
 Copy one of the example simulations of PyECLOUD:
 ```
-cp /home/user/tools/PyECLOUD/testing/test_buildup/LHC_ArcDipReal_450GeV_sey1.70_2.5e11ppb_bl_1.00ns/* .
+cp /home/user/tools/PyECLOUD/testing/tests_buildup/LHC_ArcDipReal_450GeV_sey1.70_2.5e11ppb_bl_1.00ns/* .
 ```
 The simulation configuration can be changed by editing the input files. A detailed description of the different parameters can be found in the [reference manual](Reference-Manual).
 
