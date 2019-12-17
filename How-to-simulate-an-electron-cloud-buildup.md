@@ -30,6 +30,6 @@ We run the simulation:
 python 000_run_simulation.py
 ```
 
-A script to plot some of the output is available in PyECLOUD/doc/exmaple/000_plot_main_output.py
+A script to plot some of the output is available in PyECLOUD/doc/example/000_plot_main_output.py
 
 
