@@ -46,7 +46,7 @@ To run the simulation on multiple CPU-core on a single compute (node) using pyth
 ```
 bash 001_run_multiproc.sh
 ```
-You can edit the script to increase the number of CPU-cores. 8 cores are advised for this simulation.
+You can edit the script to increase the number of CPU-cores. Using 8 cores is advisable for this simulation.
 
 To run the simulation on multiple CPU-core on multiple interconnected computers using python-multiprocessing, execute:
 ```
