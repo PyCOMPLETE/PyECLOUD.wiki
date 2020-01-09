@@ -52,7 +52,7 @@ bash 001_run_multiproc.sh
 ```
 You can edit the script to increase the number of CPU-cores. Using 8 cores is advisable for this simulation.
 
-To run the simulation on multiple CPU-core on multiple interconnected computers using python-multiprocessing, execute:
+To run the simulation on multiple CPU-core on multiple interconnected computers using mpi4py, execute:
 ```
 bash 002_run_MPI.sh
 ```
