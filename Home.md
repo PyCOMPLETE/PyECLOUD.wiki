@@ -1,4 +1,4 @@
-**As of January 2020, PyECLOUD and its related libraries support only Python 3.**
+**The Python 3 test period is over! Python 3 versions of the code are now the default, Python 2.7 is not anymore supported.**
 
 ***
 
