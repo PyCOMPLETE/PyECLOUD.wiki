@@ -3,7 +3,7 @@
 PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
 
 To operate it needs the following general **tools and libraries**:
- * Python 3.7+ (for v8.2.0 or later)
+ * Python 3.7+
  * numpy
  * scipy
  * matplotlib (mainly for examples and tests)
