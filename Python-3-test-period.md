@@ -1,4 +1,4 @@
-The Python 3 test period is over! Python 3 versions of the code are now the default.
+**The Python 3 test period is over! Python 3 versions of the code are now the default.**
 
 <!--
 ### Activate your python 3 installation
