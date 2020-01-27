@@ -1,9 +1,3 @@
-**IMPORTANT - Python 3 transition:** 
-This tutorial refers to the Python 3 version of the PyECLOUD-PyHEADTAIL suite. Until Jan 2020, Python 2.7 will still be the default Python version for PyECLOUD. The Python 3 version can be dowloaded following the instructions available [here](Python-3-test-period).
-
-**>>>> IN THIS PAGE THERE ARE LINKS TO BE CHANGED AFTER THE PYTHON 3 MERGE <<<<**
-***
-
 PyECLOUD can be used in combination with [PyHEADTAIL](https://github.com/PyCOMPLETE/PyHEADTAIL) to simulate in a self-consistent manner the interaction of the particle beam circulating in an accelerator ring with multiple e-clouds.
 
 This is done by using the PyECLOUD.PyEC4PyHT module to instantiate e-cloud elements that can be installed in a PyHEADTAIL ring.
@@ -39,7 +33,7 @@ cp -r /home/user/tools/PyPARIS_sim_class/examples/001b_simulation_with_eclouds_s
 ```
 
 The simulation configuration can be changed by editing the input file Simulation_parameters.py.
-A detailed description of the different parameters can be found in a dedicated [documentation page](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/python3_master/Simulation_parameters_doc.md).
+A detailed description of the different parameters can be found in a dedicated [documentation page](https://github.com/PyCOMPLETE/PyPARIS_sim_class/blob/master/Simulation_parameters_doc.md).
 
 To run the simulation on a single CPU-core, execute:
 ```
