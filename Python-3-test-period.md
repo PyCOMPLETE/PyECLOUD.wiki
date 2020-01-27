@@ -1,6 +1,6 @@
-This page describes how to download and install the Python 3 version in the **test period Dec 2019 - Jan 2020**.
-After this test period the Python 3 version will become the default and the only one to be maintained.
+The Python 3 test period is over! Python 3 versions of the code are now the default.
 
+<!--
 ### Activate your python 3 installation
 ```
 source ~/miniconda3/bin/activate 
@@ -77,3 +77,4 @@ I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3
 export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
 export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
 ``` 
+-->
