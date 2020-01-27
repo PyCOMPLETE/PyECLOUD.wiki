@@ -1,7 +1,3 @@
-**IMPORTANT - Python 3 transition:** Until Jan 2020, Python 2.7 will be the default Python version for PyECLOUD.
-The Python 3 version can be dowloaded following the instructions available [here](Python-3-test-period).
-As of Jan 2020, Python 3 will become the only supported python version
-
 ***
 
 ## Dependencies
@@ -9,7 +5,7 @@ As of Jan 2020, Python 3 will become the only supported python version
 PyECLOUD has been tested **exclusively on Linux** (mainly Ubuntu and SLC distributions). 
 
 To operate it needs the following general **tools and libraries**:
- * Python 2.7.XX (for v8.2.0 or earlier) / Python 3.7+ (for v8.2.0 or later)
+ * Python 3.7+ (for v8.2.0 or later)
  * numpy
  * scipy
  * matplotlib (mainly for examples and tests)
