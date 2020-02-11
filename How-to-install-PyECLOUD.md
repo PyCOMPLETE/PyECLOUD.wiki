@@ -8,7 +8,6 @@ To operate it needs the following general **tools and libraries**:
  * scipy
  * matplotlib (mainly for examples and tests)
  * cython
- * f2py
  * mpi4py (in case PyPARIS parallelization is needed)
 
 ## Preparation of your python environment
