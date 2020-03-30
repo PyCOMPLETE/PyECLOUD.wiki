@@ -63,6 +63,6 @@ cd ..
 I have cloned the tools in /home/giadarol/Desktop/PyFRIENDS_python3
 ```
 export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
-export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib$PYTHONPATH
+export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib:$PYTHONPATH
 ``` 
 (this step will have to be repeated each time you open a new shell, alternative you can put these commands in your bashrc file)
