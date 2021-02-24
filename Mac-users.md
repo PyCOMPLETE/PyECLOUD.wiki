@@ -10,3 +10,5 @@ After installing Anaconda and before installing PyECLOUD, PyHEADTAIL etc. it is 
 conda install gfortran_osx-64
 ```
 
+See also [this recipe](https://github.com/PyCOMPLETE/PyHEADTAIL/wiki/Installation-Notes#installation-on-macos-with-anaconda) (more recent) that works for for PyHEADTAIL (not tested on PyECLOUD).
+
