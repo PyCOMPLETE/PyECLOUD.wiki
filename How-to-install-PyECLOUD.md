@@ -14,8 +14,8 @@ To operate it needs the following general **tools and libraries**:
 If you are already working with the [python scipy stack](https://www.scipy.org/stackspec.html) you can skip this section
 
 Different options can be used to setup the working environment:
-* It is recommended to install [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) and use pip to install the required packages.
-   * A simple guide on how to install miniconda is available [here](Install-miniconda)
+* It is recommended to install [Miniforge](https://github.com/conda-forge/miniforge), install compilers through conda, and use pip to install the required packages.
+   * A simple guide on how to install miniforge is available [here](Install-miniforge)
 * It is possible to compile and install your python and all required packages following the instruction here:
    * [[Setup python 3 (including mpi4py) without admin rights]]
 * Some information for Mac users is available [here](Mac-users)
