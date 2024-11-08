@@ -7,6 +7,6 @@
    * **[[How to install PyECLOUD]]**
       * [[Install miniforge]]
       * [[Compile your python (py3)|Setup python 3 (including mpi4py) without admin rights]]
-      * [[Mac users]]
 
-[[Obsolete pages]]
+**[[Obsolete pages]]**
+ * [[Mac users]]
