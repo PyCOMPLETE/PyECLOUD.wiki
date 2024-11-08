@@ -4,7 +4,7 @@ Here you find some instruction on how to install miniforge (the recommended envi
 Something like:
 ```
 wget https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh
-bash Miniforge3-latest-Linux-x86_64.sh
+bash Miniforge3-Linux-x86_64.sh
 ```
 (Provide the path for the installation, in my case /home/giadarol/Desktop/PyFRIENDS_python3/miniforge3
 You will be asked whether you want to make this miniconda the default python installation for your computer (this is your choice :-) )
