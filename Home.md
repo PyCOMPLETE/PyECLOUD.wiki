@@ -45,5 +45,7 @@ A checkpointing feature can be used for recovery of aborted simulations. Details
 If you wish to cite PyECLOUD in your article, please refer to the following publication:
 
 G. Iadarola, E. Belli, K. Li, L. Mether, A. Romano, G. Rumolo,
+
 [Evolution of Python Tools for the Simulation of Electron Cloud Effects](https://inspirehep.net/literature/1627318), 
+
 JACoW IPAC2017 (2017), THPAB043.
