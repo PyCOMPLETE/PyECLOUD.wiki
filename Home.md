@@ -39,3 +39,9 @@ Documents describing the physical models and algorithms implemented in PyECLOUD 
  * [[Physical models and numerical algorithms]]
 
 A checkpointing feature can be used for recovery of aborted simulations. Details about this mode can be found [here](https://indico.cern.ch/event/772318/).
+
+## Citation
+
+If you wish to cite PyECLOUD in your article, please refer to the following publication ([INSPIRE entry](https://inspirehep.net/literature/1627318)):
+
+G. Iadarola, E. Belli, K. Li, L. Mether, A. Romano, G. Rumolo,_Evolution of Python Tools for the Simulation of Electron Cloud Effects_, JACoW IPAC2017 (2017), THPAB043.
