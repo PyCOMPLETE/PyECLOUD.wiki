@@ -73,14 +73,14 @@ export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER
 
 ### Alternative: Include packages in your Conda Environment
 
-This can be done by creating a file 'local-packages.pth' inside your conda environment in the folder:
+This can be done by creating a file `local-packages.pth` inside your conda environment in the folder:
 ```
 {/PATH/TO/CONDA/ENV}/lib/python{PYTHON.VERSION}/site-packages/local-packages.pth
 ``` 
 which contains the following lines:
-'''
+``` 
 /PATH/TO/SCRIPTS
 /PATH/TO/SCRIPTS/PyHEADTAIL
 /PATH/TO/SCRIPTS/NAFFlib
-'''
+``` 
 This will enable you to seamlessly import all the PyCOMPLETE packages inside your conda environment.
