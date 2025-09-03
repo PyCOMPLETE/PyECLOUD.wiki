@@ -10,6 +10,10 @@ To operate it needs the following general **tools and libraries**:
  * cython
  * mpi4py (in case PyPARIS parallelization is needed)
 
+If you are using Python 3.12+, distutils is deprecated. To compile the FORTRAN code, you will also need:
+ * meson
+ * setuptools
+
 ## Preparation of your python environment
 If you are already working with the [python scipy stack](https://www.scipy.org/stackspec.html) you can skip this section
 
@@ -55,7 +59,7 @@ make
 cd ..
 
 cd NAFFlib/NAFFlib
-make
+make py3
 cd ..
 ```
 
