@@ -70,3 +70,17 @@ export FOLDER_WITH_PACKAGES=/home/giadarol/Desktop/PyFRIENDS_python3
 export PYTHONPATH=$FOLDER_WITH_PACKAGES:$FOLDER_WITH_PACKAGES/PyHEADTAIL:$FOLDER_WITH_PACKAGES/NAFFlib:$PYTHONPATH
 ``` 
 (this step will have to be repeated each time you open a new shell, alternative you can put these commands in your bashrc file)
+
+### Alternative: Include packages in your Conda Environment
+
+This can be done by creating a file 'local-packages.pth' inside your conda environment in the folder:
+```
+{/PATH/TO/CONDA/ENV}/lib/python{PYTHON.VERSION}/site-packages/local-packages.pth
+``` 
+which contains the following lines:
+'''
+/PATH/TO/SCRIPTS
+/PATH/TO/SCRIPTS/PyHEADTAIL
+/PATH/TO/SCRIPTS/NAFFlib
+'''
+This will enable you to seamlessly import all the PyCOMPLETE packages inside your conda environment.
